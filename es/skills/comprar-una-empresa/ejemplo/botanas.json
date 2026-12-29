@@ -1,0 +1,760 @@
+{
+ "id": "botanas",
+ "nombre": "Botanas",
+ "busca": "Una marca que ya está en el súper de Texas",
+ "vende": "Un corporativo",
+ "una": "",
+ "varias": "",
+ "dibujo": "botanas",
+ "cuantas": 1,
+ "al_ano": 12,
+ "mes_compra": 24,
+ "tasa": 11,
+ "crece": 3.5,
+ "impuesto": 30,
+ "mide": "Venta en Texas, millones de pesos al año",
+ "hoy": 0,
+ "llega": 980,
+ "serie": [
+  0,
+  0,
+  700,
+  735,
+  772,
+  810,
+  850,
+  890,
+  925,
+  955,
+  980
+ ],
+ "opciones": [
+  {
+   "nombre": "Desde cero",
+   "tarda": 7,
+   "costo": 420,
+   "cada_ano": 0,
+   "llega": 320,
+   "deja": 32,
+   "dinero": [
+    0,
+    -69,
+    -77.5,
+    -75,
+    -61.5,
+    -42,
+    -17,
+    3,
+    17,
+    30,
+    32
+   ],
+   "valor": "",
+   "serie": [
+    0,
+    10,
+    25,
+    50,
+    85,
+    130,
+    180,
+    230,
+    270,
+    300,
+    320
+   ]
+  },
+  {
+   "nombre": "Distribuidor",
+   "tarda": 2,
+   "costo": 10,
+   "cada_ano": 0,
+   "llega": 170,
+   "deja": 6.8,
+   "dinero": [
+    -10,
+    1.6,
+    3.2,
+    4.4,
+    5.2,
+    5.8,
+    6.2,
+    6.4,
+    6.6,
+    6.72,
+    6.8
+   ],
+   "valor": "",
+   "serie": [
+    0,
+    40,
+    80,
+    110,
+    130,
+    145,
+    155,
+    160,
+    165,
+    168,
+    170
+   ]
+  }
+ ],
+ "ebitda": 90,
+ "sola": 610,
+ "sola_nota": "$90 de EBITDA, por unas 6.8 veces",
+ "razones": [
+  {
+   "nombre": "Fábrica propia",
+   "anual": "",
+   "vale": 240,
+   "responsable": "Director de planta",
+   "nota": "La producción se hace en tu planta"
+  },
+  {
+   "nombre": "Tus marcas en el súper",
+   "anual": "",
+   "vale": 260,
+   "responsable": "Gerente de exportación",
+   "nota": "Entran junto con la marca comprada"
+  }
+ ],
+ "integrar": 90,
+ "integrar_nota": "Traslado, etiquetas y sistemas",
+ "quedas": 120,
+ "credito": {
+  "propio": 320,
+  "comprado": 90,
+  "debes": 600,
+  "veces": 2.5
+ },
+ "deuda_nota": "",
+ "embudo": {
+  "que": "marcas de botanas en Texas",
+  "total": 130,
+  "fin": "en venta",
+  "de": "Las 7 finalistas",
+  "no": "Agenda",
+  "si": "Sigue"
+ },
+ "filtros": [
+  {
+   "por": "no están en el súper",
+   "salen": 82,
+   "agenda": 0
+  },
+  {
+   "por": "cuestan más de lo que puedes pagar",
+   "salen": 29,
+   "agenda": 0
+  },
+  {
+   "por": "perderían su anaquel al cambiar de dueño",
+   "salen": 12,
+   "agenda": 0
+  },
+  {
+   "por": "sirven, pero hoy no se venden",
+   "salen": 5,
+   "agenda": 1
+  }
+ ],
+ "criterios": [
+  {
+   "nombre": "Lugar en súper",
+   "peso": 30
+  },
+  {
+   "nombre": "Cabe en tu fábrica",
+   "peso": 25
+  },
+  {
+   "nombre": "Precio",
+   "peso": 20
+  },
+  {
+   "nombre": "Se vende hoy",
+   "peso": 15
+  },
+  {
+   "nombre": "Personal",
+   "peso": 10
+  }
+ ],
+ "candidatas": [
+  {
+   "nombre": "Totopos, Houston",
+   "notas": [
+    5,
+    5,
+    4,
+    4,
+    3
+   ],
+   "sigue": 1,
+   "anos": 1.7
+  },
+  {
+   "nombre": "Chicharrón, El Paso",
+   "notas": [
+    4,
+    5,
+    4,
+    4,
+    4
+   ],
+   "sigue": 1,
+   "anos": 2.9
+  },
+  {
+   "nombre": "Papas, San Antonio",
+   "notas": [
+    5,
+    4,
+    4,
+    1,
+    4
+   ],
+   "sigue": 0,
+   "anos": 4.6
+  },
+  {
+   "nombre": "Palomitas, Dallas",
+   "notas": [
+    4,
+    4,
+    3,
+    2,
+    4
+   ],
+   "sigue": 0,
+   "anos": 5.5
+  },
+  {
+   "nombre": "Cacahuate, Austin",
+   "notas": [
+    4,
+    3,
+    4,
+    1,
+    3
+   ],
+   "sigue": 0,
+   "anos": 6.3
+  },
+  {
+   "nombre": "Plátano, McAllen",
+   "notas": [
+    3,
+    4,
+    4,
+    2,
+    3
+   ],
+   "sigue": 0,
+   "anos": 7.4
+  },
+  {
+   "nombre": "Tortilla, Laredo",
+   "notas": [
+    3,
+    4,
+    3,
+    1,
+    3
+   ],
+   "sigue": 0,
+   "anos": 8.2
+  }
+ ],
+ "ventana": {
+  "que": "Años que lleva el director de cada marca",
+  "x": "Años desde que llegó",
+  "ini": 0,
+  "fin": 3,
+  "banda": [
+   "Vende o liquida más hasta el año 3",
+   "Preséntate en sus primeros 100 días"
+  ],
+  "nota": "",
+  "grupos": []
+ },
+ "personas": [
+  {
+   "nombre": "Exdirector de botanas",
+   "papel": "presenta",
+   "hoy": 3,
+   "oferta": 3,
+   "como": "Ya lo conoces"
+  },
+  {
+   "nombre": "Gerente de la marca",
+   "papel": "influye",
+   "hoy": 1,
+   "oferta": 2,
+   "como": "Lo buscas tú"
+  },
+  {
+   "nombre": "Banquero de inversión",
+   "papel": "influye",
+   "hoy": 2,
+   "oferta": 3,
+   "como": "Te lo presenta el exdirector"
+  },
+  {
+   "nombre": "El supermercado",
+   "papel": "veto",
+   "hoy": 0,
+   "oferta": 2,
+   "como": "Te lleva el gerente"
+  },
+  {
+   "nombre": "Director de finanzas",
+   "papel": "firma",
+   "hoy": 1,
+   "oferta": 2,
+   "como": "Te lo presenta el banquero"
+  },
+  {
+   "nombre": "El consejo",
+   "papel": "firma",
+   "hoy": 0,
+   "oferta": 2,
+   "como": "Te lleva Finanzas"
+  }
+ ],
+ "proceso": {
+  "como": "subasta",
+  "que": "Compradores que entran a cada etapa",
+  "nota": "Subasta con banquero, ocho meses",
+  "etapas": [
+   {
+    "cifra": "16",
+    "docs": "Ficha (teaser) y confidencialidad (NDA)",
+    "sabes": "Qué vende, sin decir quién",
+    "obliga": "A guardar confidencialidad",
+    "objeto": "ficha",
+    "nivel": 1
+   },
+   {
+    "cifra": "8",
+    "docs": "Memorándum (CIM) y primera oferta",
+    "sabes": "Las cifras, según el vendedor",
+    "obliga": "A pagar tus gastos, pero el precio sigue abierto",
+    "objeto": "memo",
+    "nivel": 1
+   },
+   {
+    "cifra": "3",
+    "docs": "Directivos y cuarto de datos (data room)",
+    "sabes": "Qué cifras son ciertas",
+    "obliga": "A pagar a tus abogados y contadores",
+    "objeto": "archivo",
+    "nivel": 2
+   },
+   {
+    "cifra": "2 → 1",
+    "docs": "Ajuste de valor, oferta final y contrato",
+    "sabes": "Qué falta para cerrar",
+    "obliga": "A comprar, si se cumple lo pactado",
+    "objeto": "contrato",
+    "nivel": 4
+   }
+  ]
+ },
+ "forma": "activos",
+ "sin_acciones": 0,
+ "piezas": [
+  {
+   "nombre": "Contrato con el súper",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Fábrica y empleados",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Deudas y demandas",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Impuestos federales",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  }
+ ],
+ "fiscal": {
+  "base": 700,
+  "anos": 15,
+  "impuesto": 21
+ },
+ "carta": {
+  "precio": 700,
+  "nota": "para empezar",
+  "que": "Primera oferta en la subasta",
+  "renglones": [
+   {
+    "nombre": "Qué compra",
+    "dice": "Marca e inventario",
+    "obliga": 0
+   },
+   {
+    "nombre": "Exclusividad",
+    "dice": "No hay en la subasta",
+    "obliga": 0
+   },
+   {
+    "nombre": "Confidencialidad",
+    "dice": "Sigue vigente",
+    "obliga": 1
+   },
+   {
+    "nombre": "Gastos",
+    "dice": "Cada quien los suyos",
+    "obliga": 1
+   },
+   {
+    "nombre": "Ley y tribunales",
+    "dice": "Texas",
+    "obliga": 1
+   }
+  ]
+ },
+ "hallazgos": [
+  {
+   "area": "Finanzas",
+   "que": "Los $90 de EBITDA ya incluyen el reparto",
+   "destino": "nada",
+   "haces": "El precio queda igual",
+   "monto": "",
+   "responsable": ""
+  },
+  {
+   "area": "Fiscal",
+   "que": "Texas te puede cobrar impuestos atrasados",
+   "destino": "condicion",
+   "haces": "Pide constancia por cada impuesto",
+   "monto": "",
+   "responsable": "Fiscalista"
+  },
+  {
+   "area": "Legal",
+   "que": "El contrato con el súper vence en ocho meses",
+   "destino": "condicion",
+   "haces": "Se renueva o no compra",
+   "monto": "",
+   "responsable": "Abogados"
+  },
+  {
+   "area": "Personal",
+   "que": "Ningún empleado pasa con la marca",
+   "destino": "nada",
+   "haces": "Nada",
+   "monto": "",
+   "responsable": ""
+  },
+  {
+   "area": "Operación",
+   "que": "El reparto lo hace el vendedor",
+   "destino": "garantia",
+   "haces": "Retienes $12 de cada $100",
+   "monto": 108,
+   "responsable": "Gerente de exportación"
+  }
+ ],
+ "pagos": [
+  {
+   "nombre": "al pasar el reparto",
+   "corto": "Reparto",
+   "mes": 12,
+   "oferta": 0,
+   "final": 12,
+   "tipo": "si"
+  },
+  {
+   "nombre": "garantía",
+   "corto": "Garantía",
+   "mes": 18,
+   "oferta": 10,
+   "final": 10,
+   "tipo": "garantia"
+  }
+ ],
+ "precio": 900,
+ "deuda": 0,
+ "caja": 0,
+ "faltante": 0,
+ "contratos": [
+  {
+   "nombre": "Compraventa (APA)",
+   "con": "El corporativo",
+   "asegura": "Qué compras y qué no",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 0
+  },
+  {
+   "nombre": "Cesión de la marca",
+   "con": "El dueño del registro",
+   "asegura": "La marca con su clientela",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 0
+  },
+  {
+   "nombre": "Contrato con el súper",
+   "con": "El supermercado",
+   "asegura": "Tu lugar en el anaquel",
+   "dibujo": "contrato",
+   "vendedor": 0,
+   "listo": 0
+  },
+  {
+   "nombre": "Transición (TSA)",
+   "con": "El corporativo",
+   "asegura": "Un año de reparto",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 0
+  },
+  {
+   "nombre": "Garantía (escrow)",
+   "con": "El vendedor y un banco",
+   "asegura": "$90 durante 18 meses",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 0
+  },
+  {
+   "nombre": "No competencia",
+   "con": "El corporativo",
+   "asegura": "Un año sin relanzarla en Texas",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 0
+  }
+ ],
+ "clausulas": [
+  {
+   "nombre": "Tope de lo que te regresa",
+   "clave": "tope",
+   "unidad": "%",
+   "vendedor": 5,
+   "tu": 15,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "Tiempo para reclamar",
+   "clave": "plazo",
+   "unidad": "meses",
+   "vendedor": 12,
+   "tu": 24,
+   "acuerdo": 18
+  },
+  {
+   "nombre": "Deducible",
+   "clave": "desde",
+   "unidad": "%",
+   "vendedor": 1,
+   "tu": 0,
+   "acuerdo": 0.5
+  },
+  {
+   "nombre": "Dinero en garantía",
+   "clave": "garantia",
+   "unidad": "%",
+   "vendedor": 0,
+   "tu": 15,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "No competencia",
+   "clave": "competencia",
+   "unidad": "anos",
+   "vendedor": 0,
+   "tu": 2,
+   "acuerdo": 1
+  }
+ ],
+ "reclamo": 20,
+ "rondas": {
+  "tipo": "subasta",
+  "tu": [
+   700,
+   780,
+   850,
+   900
+  ],
+  "otro": [
+   680,
+   760,
+   870,
+   910,
+   960
+  ]
+ },
+ "condiciones": [
+  {
+   "nombre": "El súper",
+   "que": "Renueva con Botanas",
+   "listo": 0
+  },
+  {
+   "nombre": "Impuestos",
+   "que": "Texas confirma que está al día",
+   "listo": 0
+  },
+  {
+   "nombre": "Marca libre",
+   "que": "No garantiza deudas del vendedor",
+   "listo": 0
+  },
+  {
+   "nombre": "Tu crédito",
+   "que": "El banco deposita",
+   "listo": 0
+  }
+ ],
+ "entregas": [
+  {
+   "nombre": "Marca",
+   "que": "Cesión firmada y por registrar"
+  },
+  {
+   "nombre": "Súper",
+   "que": "Contrato a nombre de Botanas"
+  },
+  {
+   "nombre": "Inventario",
+   "que": "Se cuenta y se revisa ese día"
+  }
+ ],
+ "notas": {
+  "tesis": [
+   [
+    "Compra",
+    "Marca con lugar en el supermercado"
+   ],
+   [
+    "No compra",
+    "Marcas que solo venden en línea"
+   ],
+   [
+    "La opera",
+    "Tu gerente de exportación"
+   ]
+  ],
+  "ventana": [
+   [
+    "Señal",
+    "Llega un director de fuera"
+   ],
+   [
+    "Preséntate",
+    "En sus primeros cien días"
+   ],
+   [
+    "Se enfría",
+    "Después del tercer año"
+   ]
+  ],
+  "mapa": [
+   [
+    "Mes 1",
+    "Comes con el exdirector"
+   ],
+   [
+    "Mes 2",
+    "Le dejas al banquero tu tesis en una hoja"
+   ],
+   [
+    "Mes 8",
+    "Con permiso del vendedor, hablas con el súper"
+   ]
+  ],
+  "planb": [
+   [
+    "El suyo",
+    "Quedarse la marca o esperar otra oferta"
+   ],
+   [
+    "Para mejorarlo",
+    "Apalabra al distribuidor antes de ofertar"
+   ]
+  ],
+  "estructura": [
+   [
+    "Escoge",
+    "Activos: quiere marca y anaquel"
+   ],
+   [
+    "Con capital",
+    "El corporativo no busca socios"
+   ],
+   [
+    "Cuidado con",
+    "El súper tiene que aceptar el cambio"
+   ]
+  ],
+  "pago": [
+   [
+    "EBITDA",
+    "$90, con el reparto a precio de mercado"
+   ],
+   [
+    "Al cierre",
+    "Pagas menos si el vendedor deja menos de $70 al cierre"
+   ],
+   [
+    "Garantía",
+    "10% por 18 meses, por impuestos y demandas"
+   ],
+   [
+    "Se cancela si",
+    "El súper no conserva la marca"
+   ]
+  ],
+  "cheque": [
+   [
+    "Deudas",
+    "Las que no asumes se quedan con el vendedor"
+   ],
+   [
+    "Inventario",
+    "Se cuenta ese día y, si falta, baja el precio"
+   ]
+  ]
+ },
+ "escala": {
+  "rutas": [
+   0,
+   1000,
+   500
+  ],
+  "ventana": [
+   0,
+   9,
+   3
+  ],
+  "planb": [
+   500,
+   1100,
+   200
+  ],
+  "tope": [
+   600,
+   1000,
+   100
+  ]
+ },
+ "revision_t": {},
+ "supuestos": [],
+ "pendientes": []
+}

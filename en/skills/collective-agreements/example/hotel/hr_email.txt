@@ -1,0 +1,14 @@
+From: Human Resources
+To: CEO
+Subject: Inputs for the 2027 contract review
+
+Here are the payroll file and inputs I pulled together with Finance and Operations for the renewal. All amounts are in Mexican pesos.
+
+- The contract covers 600 employees. In the file I flagged the 420 jobs that need relief staff: 300 work 48 hours a week, 80 work 45 hours, and 40 work 42 hours. Other departments can adjust schedules as hours drop without adding headcount.
+- Finance approved up to $14 million in added annual spending. My draft offer is a 6.5% direct raise and a phased workweek: 44 hours in 2027, 42 in 2028, and 40 from 2029 on. Anyone already working fewer hours than a given year’s cap keeps their current schedule.
+- To cost each new relief hire, use the average pay of the jobs that need relief staff, including the raise and 35 cents in payroll charges per peso.
+- When testing an extra vacation day, use a 25% vacation premium and 294 workdays a year per relief hire.
+- Finance estimates each strike day costs $900,000 in lost margin before wages. For this analysis, assume the company pays half of back wages.
+
+Best,
+HR

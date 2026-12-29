@@ -1,0 +1,46 @@
+SOFTWARE DE RUTAS -- notas, como fueron saliendo. [Empresa inventada para probar la guía para IA]
+Compramos nosotros: Paqueteria, 900 camionetas. Venden: los fundadores y un fondo. Hoy somos sus clientes, probamos el software en una ciudad. No hay otro comprador.
+
+>> por que no lo hacemos nosotros
+Sistemas dice que hacerlo cuesta 125 millones y tarda 6 anios; ahorraria 26 al anio en el anio 10 y dejaria 12.6 al anio. Flujo por anio: -17.5, -24.5, -24.5, -21, 1.4, 7, 10.5, 11.9, 12.6, 12.6.
+Rentarlo: 7 al anio. El primer anio nos deja 3.5 ya pagada la renta, luego 6.3, 6.3, 5.6, 4.2, 2.8, 1.4, 0.7, 0.7 y 0.7, porque el competidor tambien lo puede rentar.
+Comprandolo ahorramos 34 al anio en el anio 10. Cerrariamos como en el mes 28.
+
+>> como llegamos a esta
+Revisamos 70 proveedores. 44 solo rastrean camiones. 15 no son duenios de su codigo. A 7 ya los usa la competencia. Los 4 que quedaban probaron con nuestros datos y 3 fallaron. Queda la de Monterrey.
+
+>> sus numeros (miles de pesos, 2025)
+EBITDA ............. 20,000   lo revisamos contra facturas y banco, cuadra
+Compras de equipo y servidores: 2021 3,700 / 2022 3,100 / 2023 3,600 / 2024 3,400 / 2025 3,800. Nada fue para crecer.
+Su negocio crece solo como 4% al anio.
+Deuda al cierre 18 millones, ya con lo que cobraron por adelantado a tres clientes. Caja 6 millones. Les falta inventario y cobranza por 3 millones contra lo normal de 24 meses.
+
+>> el equipo
+Cuatro personas escribieron el software. Las platicas fueron una por una, sin su jefe (notas en carpeta 5). Dos no estan seguros de quedarse en una empresa grande.
+Propuesta de Memo: que ya no sea 10% sino 25% del precio lo que se paga solo si el software cumple con el ahorro. Mismo mes 24. Lo vigila el jefe de reparto.
+
+>> el codigo
+Dos de los programadores empezaron el codigo antes de entrar a la empresa y nunca lo cedieron. Si el codigo no es de la empresa no compramos nada. Los abogados ya tienen el documento, falta que lo firmen.
+
+>> otros
+Hay 2 millones de IVA en disputa. El fiscalista dice que si se pierde lo tiene que pagar el vendedor.
+Dos clientes tienen en su contrato que deben aceptar al nuevo duenio. No han contestado.
+El abogado ya confirmo que no hay que pedir permiso de competencia. El credito ya esta autorizado.
+
+>> lo que ahorramos nosotros
+Gasolina: gastamos 12 mil pesos al mes por camioneta. En la prueba bajo 12%. La firma el jefe de flotilla.
+Horas de reparto: chofer y ayudante cuestan 28 mil al mes por camioneta. En la prueba salieron las mismas entregas con 6% menos horas. La firma el jefe de reparto.
+Primer anio la mitad, segundo 90%, tercero todo.
+Fue una ciudad plana y sin lluvia.
+Bonos para que el equipo siga e instalarlo en las camionetas: 35.
+
+>> como va la negociacion
+Carta de intencion en 180, 60 dias de exclusividad. Despues ofrecimos 205, 220 y 230. Ellos pedian 315, luego 280, 250 y ya aceptaron 230.
+Como se paga: antes de revisar era 80% al cierre, 10% en garantia a 18 meses y 10% en el mes 24. Ahora 65, 10 y 25.
+El fondo quiere cobrar y ya no deber nada. Tope: ellos 5%, nosotros 20%, quedo en 10%. Tiempo 12 / 24 / 18 meses. Deducible 1% / 0.25% / 0.5%. No competencia: nada / 3 / 2 anios.
+Del fondo: "no hay pasivos ocultos, favor de no mencionar el tema del IVA al consejo"
+
+>> finanzas
+rendimiento que pedimos 12%, crecimiento 2%, impuesto 30%
+nuestro EBITDA 140, debemos 248, el banco presta hasta 2.5 veces el EBITDA de los dos
+El consejo pide que la compra deje por lo menos 40 millones.

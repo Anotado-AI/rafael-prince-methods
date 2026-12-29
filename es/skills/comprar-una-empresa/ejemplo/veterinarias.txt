@@ -1,0 +1,40 @@
+COMPRA DE CLINICAS -- notas de las visitas. [Empresas inventadas para probar la guía para IA]
+Compramos nosotros: cadena de 25 clinicas veterinarias. Queremos otras 25. Venden: sus duenios, casi todos medicos sin quien los releve. Personas fisicas, no hay acciones.
+
+>> como llegamos a estas
+800 clinicas en la region. 540 tienen un solo medico, no nos sirven. A 170 les tocamos la puerta y el duenio no quiso platicar, hay que volver a llamar. 60 no ganan lo que dicen. Quedaron 30, solo podemos negociar con 15 a la vez.
+
+>> que piden (millones de pesos, sin deudas)
+5.8 / 6.4 / 6.9 / 7.2 / 7.5 / 7.7 / 7.9 / 8.1 / 8.3 / 8.5 / 8.7 / 8.9 / 9.8 / 10.4 / 11.2
+
+>> una clinica tipica, en pesos
+EBITDA: 1,600,000
+Compras de equipo: 2021 $150,000 / 2022 $190,000 / 2023 $560,000 (de aqui $400,000 fueron para abrir una estetica) / 2024 $210,000 / 2025 $190,000
+Clinicas asi se venden en unas 4 veces su EBITDA.
+Para valuar una clinica chica usamos 19%, porque depende mucho del medico. Crecimiento 3%.
+
+>> la de 8.9, el Dr. Olmedo
+El local es suyo. La clinica no le paga renta y no viene en los numeros. Preguntamos en tres locales de la misma calle: $16,200, $16,700 y $17,100 al mes. Gana lo mismo que las demas antes de eso.
+El Dr. dice "eso no tiene nada que ver con el precio".
+Declaro lo mismo que vendio, eso esta bien. Los empleados pasan con su antiguedad: unos $100,000 de deudas anteriores que tiene que cubrir el.
+El es el medico responsable. Si no se queda dos anios no nos interesa.
+
+>> que mejora con la cadena, por clinica y por anio
+- medicina y alimento con nuestro descuento: $548,000. Responde Compras
+- abrir noches y domingos, las guardias se reparten entre clinicas: $791,000. Responde el director medico
+45% el primer anio, 85% el segundo y ya completo el tercero.
+Equipo, sistema y permisos: $800,000 por clinica.
+
+>> los otros caminos
+Abrir 25 desde cero: 118 millones y 7 anios. Finanzas ya hizo la cuenta: a valor de hoy pierde 8.5.
+Franquicias: 12 millones, 4 anios para llegar a 25. A valor de hoy deja 11.94.
+Compramos como 11 al anio, a partir del mes 20.
+
+>> como pagamos, igual con todos
+70% al cierre, 10% en garantia 12 meses, 20% en el mes 24 si los clientes siguen. El mismo contrato para todos: compraventa, renta del local a cinco anios, servicios del medico, garantia y no competencia por un anio.
+Tope 10%, un anio para reclamar, deducible 0.5%.
+
+>> finanzas
+la cadena pide 12%, crecimiento 3%, impuesto 30%
+Cada clinica nos tiene que dejar por lo menos 1 millon.
+EBITDA de la cadena 52, debemos 90, el banco presta 2.5 veces el EBITDA del grupo. Este anio compramos 11.

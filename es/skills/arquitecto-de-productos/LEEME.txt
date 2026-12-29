@@ -1,0 +1,18 @@
+PRODUCTOS DIGITALES
+Guía para IA de Rafael Prince. No necesitas saber programar.
+
+QUÉ RESUELVE
+Cómo diseñar, revisar y lanzar un producto digital cuando la IA escribe el código: qué decides en cada paso y con qué tope conviene abrir.
+
+CÓMO USARLA
+1. Crea una carpeta nueva y pon ahí este .zip con los documentos de tu caso.
+2. Abre esa carpeta con una IA de escritorio: Claude, ChatGPT (en su sección Codex) o Antigravity, de Google.
+3. Copia y pega este mensaje:
+
+Quiero usar la guía «Productos digitales» de Rafael Prince. Usa la que ya esté en esta carpeta (arquitecto-de-productos.zip o la carpeta arquitecto-de-productos). Si no está, descarga https://github.com/Anotado-AI/rafael-prince-methods/releases/download/v1.0.0/arquitecto-de-productos.zip en esta carpeta. No hace falta usar git; si necesitas permiso para usar internet, pídemelo. Antes de empezar, lee SKILL.md completo, explícame en palabras sencillas qué vas a hacer y pregúntame lo que necesites.
+
+Tu IA leerá los archivos de esa carpeta. Borra antes nombres y datos que no hagan falta.
+
+SI NO USAS IA
+Descarga la app y ábrela con doble clic. Funciona en tu navegador sin enviar datos a internet:
+https://github.com/Anotado-AI/rafael-prince-methods/releases/latest/download/app-probar-un-producto-digital.html

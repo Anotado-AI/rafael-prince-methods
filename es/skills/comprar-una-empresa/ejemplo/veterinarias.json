@@ -1,0 +1,817 @@
+{
+ "id": "veterinarias",
+ "nombre": "Veterinarias",
+ "busca": "25 clínicas de otros dueños",
+ "vende": "El dueño, sin quien lo releve",
+ "una": "clínica",
+ "varias": "clínicas",
+ "dibujo": "veterinarias",
+ "cuantas": 25,
+ "al_ano": 11,
+ "mes_compra": 20,
+ "tasa": 12,
+ "crece": 3,
+ "impuesto": 30,
+ "mide": "Clínicas de la cadena",
+ "hoy": 25,
+ "llega": 50,
+ "serie": [
+  25,
+  25,
+  29,
+  40,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50
+ ],
+ "opciones": [
+  {
+   "nombre": "Abrirlas",
+   "tarda": 7,
+   "costo": 118,
+   "cada_ano": 0,
+   "llega": 50,
+   "deja": "",
+   "dinero": [],
+   "valor": -8.5282,
+   "serie": [
+    25,
+    28,
+    32,
+    36,
+    39,
+    43,
+    47,
+    50,
+    50,
+    50,
+    50
+   ]
+  },
+  {
+   "nombre": "Franquicias",
+   "tarda": 4,
+   "costo": 12,
+   "cada_ano": 0,
+   "llega": 50,
+   "deja": "",
+   "dinero": [],
+   "valor": 11.94,
+   "serie": [
+    25,
+    31,
+    38,
+    44,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ]
+  }
+ ],
+ "ebitda": 1.6,
+ "sola": 6.4,
+ "sola_nota": "$1.6 de EBITDA, por 4 veces",
+ "razones": [
+  {
+   "nombre": "Compras juntas",
+   "anual": "",
+   "vale": 1.8,
+   "responsable": "Compras",
+   "nota": "Medicinas y alimento con descuento"
+  },
+  {
+   "nombre": "Más horas abiertas",
+   "anual": "",
+   "vale": 2.6,
+   "responsable": "Director médico",
+   "nota": "Las clínicas se reparten las guardias"
+  }
+ ],
+ "integrar": 0.8,
+ "integrar_nota": "Aparatos, sistema y permisos",
+ "quedas": 1,
+ "credito": {
+  "propio": 52,
+  "comprado": 17.6,
+  "debes": 90,
+  "veces": 2.5
+ },
+ "deuda_nota": "2.5 × EBITDA del grupo",
+ "embudo": {
+  "que": "clínicas en la región",
+  "total": 800,
+  "fin": "en el año",
+  "de": "7 de las 30 finalistas",
+  "no": "Fuera",
+  "si": "Sigue"
+ },
+ "filtros": [
+  {
+   "por": "tienen un solo médico",
+   "salen": 540,
+   "agenda": 0
+  },
+  {
+   "por": "sirven, pero el dueño no quiso platicar",
+   "salen": 170,
+   "agenda": 1
+  },
+  {
+   "por": "no comprueban lo que ganan",
+   "salen": 60,
+   "agenda": 0
+  },
+  {
+   "por": "solo se negocia con 15 a la vez",
+   "salen": 15,
+   "agenda": 1
+  },
+  {
+   "por": "piden más de lo que valen para ti",
+   "salen": 4,
+   "agenda": 0
+  }
+ ],
+ "criterios": [
+  {
+   "nombre": "Dos médicos o más",
+   "peso": 25
+  },
+  {
+   "nombre": "Utilidad comprobada",
+   "peso": 25
+  },
+  {
+   "nombre": "Local con renta",
+   "peso": 20
+  },
+  {
+   "nombre": "Médico se queda",
+   "peso": 20
+  },
+  {
+   "nombre": "Precio",
+   "peso": 10
+  }
+ ],
+ "candidatas": [
+  {
+   "nombre": "Toluca",
+   "notas": [
+    5,
+    4,
+    5,
+    4,
+    4
+   ],
+   "sigue": 1,
+   "anos": ""
+  },
+  {
+   "nombre": "Puebla",
+   "notas": [
+    4,
+    5,
+    4,
+    4,
+    3
+   ],
+   "sigue": 1,
+   "anos": ""
+  },
+  {
+   "nombre": "León",
+   "notas": [
+    4,
+    4,
+    4,
+    5,
+    4
+   ],
+   "sigue": 1,
+   "anos": ""
+  },
+  {
+   "nombre": "Celaya",
+   "notas": [
+    4,
+    4,
+    5,
+    3,
+    4
+   ],
+   "sigue": 1,
+   "anos": ""
+  },
+  {
+   "nombre": "Pachuca",
+   "notas": [
+    3,
+    4,
+    1,
+    4,
+    4
+   ],
+   "sigue": 0,
+   "anos": ""
+  },
+  {
+   "nombre": "Morelia",
+   "notas": [
+    4,
+    4,
+    4,
+    1,
+    3
+   ],
+   "sigue": 0,
+   "anos": ""
+  },
+  {
+   "nombre": "Irapuato",
+   "notas": [
+    4,
+    3,
+    4,
+    4,
+    1
+   ],
+   "sigue": 0,
+   "anos": ""
+  }
+ ],
+ "ventana": {
+  "que": "Edad de los quince dueños",
+  "x": "",
+  "ini": "",
+  "fin": "",
+  "banda": [],
+  "nota": "Número de dueños",
+  "grupos": [
+   {
+    "nombre": "Menos de 55",
+    "cuantos": 2,
+    "nota": "Todavía es pronto",
+    "si": 0
+   },
+   {
+    "nombre": "55 a 60",
+    "cuantos": 3,
+    "nota": "Preséntate aquí",
+    "si": 1
+   },
+   {
+    "nombre": "61 a 70",
+    "cuantos": 8,
+    "nota": "62 de cada 100 planean retirarse a esta edad",
+    "si": 1
+   },
+   {
+    "nombre": "71 o más",
+    "cuantos": 2,
+    "nota": "24 de cada 100 planean esperar hasta aquí",
+    "si": 0
+   }
+  ]
+ },
+ "personas": [
+  {
+   "nombre": "Médico que ya te vendió",
+   "papel": "presenta",
+   "hoy": 3,
+   "oferta": 3,
+   "como": "Ya lo conoces"
+  },
+  {
+   "nombre": "Su segundo médico",
+   "papel": "influye",
+   "hoy": 1,
+   "oferta": 2,
+   "como": "Te lo presenta el dueño"
+  },
+  {
+   "nombre": "Su contador",
+   "papel": "influye",
+   "hoy": 1,
+   "oferta": 2,
+   "como": "Lo buscas tú"
+  },
+  {
+   "nombre": "Su pareja",
+   "papel": "veto",
+   "hoy": 0,
+   "oferta": 2,
+   "como": "Te la presenta el dueño"
+  },
+  {
+   "nombre": "El dueño",
+   "papel": "firma",
+   "hoy": 1,
+   "oferta": 3,
+   "como": "Te lo presenta el médico"
+  }
+ ],
+ "proceso": {
+  "como": "directo",
+  "que": "Mes en que empieza cada etapa",
+  "nota": "Trato directo con cada dueño",
+  "etapas": [
+   {
+    "cifra": "Mes 0",
+    "docs": "Un café y confidencialidad",
+    "sabes": "Por qué vende y cuándo",
+    "obliga": "A guardar confidencialidad",
+    "objeto": "cafe",
+    "nivel": 1
+   },
+   {
+    "cifra": "Mes 8",
+    "docs": "Carta de intención (LOI) de una hoja",
+    "sabes": "Cuánto pide",
+    "obliga": "A pagar tus gastos, y el dueño te espera",
+    "objeto": "carta",
+    "nivel": 1
+   },
+   {
+    "cifra": "Mes 9",
+    "docs": "Cifras, local y empleados",
+    "sabes": "Cuánto gana si paga renta",
+    "obliga": "A pagar la revisión",
+    "objeto": "archivo",
+    "nivel": 2
+   },
+   {
+    "cifra": "Mes 12",
+    "docs": "El mismo contrato para todos",
+    "sabes": "Qué médicos se quedan",
+    "obliga": "A comprar, si se cumple lo pactado",
+    "objeto": "contratos",
+    "nivel": 4
+   }
+  ]
+ },
+ "forma": "activos",
+ "sin_acciones": 1,
+ "piezas": [
+  {
+   "nombre": "Permisos y renta",
+   "acciones": 0,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Empleados y antigüedad",
+   "acciones": 0,
+   "activos": 1,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Deudas y demandas",
+   "acciones": 0,
+   "activos": 0,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Impuestos atrasados",
+   "acciones": 0,
+   "activos": 1,
+   "tipo": "mal"
+  }
+ ],
+ "fiscal": {
+  "base": "",
+  "anos": 15,
+  "impuesto": 30
+ },
+ "carta": {
+  "precio": 7.5,
+  "nota": "por comprobar",
+  "que": "Carta de intención (LOI) de una hoja",
+  "renglones": [
+   {
+    "nombre": "Qué compra",
+    "dice": "Aparatos y clientela",
+    "obliga": 0
+   },
+   {
+    "nombre": "Exclusividad",
+    "dice": "60 días, prorrogables",
+    "obliga": 1
+   },
+   {
+    "nombre": "Confidencialidad",
+    "dice": "Sigue vigente",
+    "obliga": 1
+   },
+   {
+    "nombre": "Gastos",
+    "dice": "Cada quien los suyos",
+    "obliga": 1
+   },
+   {
+    "nombre": "Ley y tribunales",
+    "dice": "México",
+    "obliga": 1
+   }
+  ]
+ },
+ "hallazgos": [
+  {
+   "area": "Finanzas",
+   "que": "Faltaba contar la renta: gana $1.4, no $1.6",
+   "destino": "precio",
+   "haces": "El máximo baja de $9 a $8.2",
+   "monto": 0.8,
+   "responsable": "Contador"
+  },
+  {
+   "area": "Fiscal",
+   "que": "Declaró lo mismo que vendió",
+   "destino": "nada",
+   "haces": "El precio queda igual",
+   "monto": "",
+   "responsable": ""
+  },
+  {
+   "area": "Legal",
+   "que": "El local es del dueño",
+   "destino": "condicion",
+   "haces": "Renta firmada por cinco años",
+   "monto": "",
+   "responsable": "Abogados"
+  },
+  {
+   "area": "Personal",
+   "que": "Los empleados conservan su antigüedad",
+   "destino": "garantia",
+   "haces": "El dueño cubre las deudas anteriores",
+   "monto": 0.1,
+   "responsable": "Abogados"
+  },
+  {
+   "area": "Operación",
+   "que": "El dueño es el médico responsable",
+   "destino": "condicion",
+   "haces": "Acuerda seguir dos años",
+   "monto": "",
+   "responsable": "Director médico"
+  }
+ ],
+ "pagos": [
+  {
+   "nombre": "garantía",
+   "corto": "Garantía",
+   "mes": 12,
+   "oferta": 10,
+   "final": 10,
+   "tipo": "garantia"
+  },
+  {
+   "nombre": "si los clientes siguen",
+   "corto": "Clientes",
+   "mes": 24,
+   "oferta": 20,
+   "final": 20,
+   "tipo": "si"
+  }
+ ],
+ "precio": "",
+ "deuda": 0,
+ "caja": 0,
+ "faltante": 0,
+ "contratos": [
+  {
+   "nombre": "Compraventa",
+   "con": "El dueño",
+   "asegura": "El mismo contrato para todas",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "Renta del local",
+   "con": "El dueño del local",
+   "asegura": "Cinco años, y opción a cinco más",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "Servicios del médico",
+   "con": "El médico que vende",
+   "asegura": "Acuerdo para seguir dos años",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "Garantía",
+   "con": "El dueño",
+   "asegura": "$0.75 durante 12 meses",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "No competencia",
+   "con": "El dueño",
+   "asegura": "Un año sin abrir otra en la zona",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 1
+  }
+ ],
+ "clausulas": [
+  {
+   "nombre": "Tope de lo que te regresa",
+   "clave": "tope",
+   "unidad": "%",
+   "vendedor": 5,
+   "tu": 20,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "Tiempo para reclamar",
+   "clave": "plazo",
+   "unidad": "meses",
+   "vendedor": 6,
+   "tu": 18,
+   "acuerdo": 12
+  },
+  {
+   "nombre": "Deducible",
+   "clave": "desde",
+   "unidad": "%",
+   "vendedor": 1,
+   "tu": 0,
+   "acuerdo": 0.5
+  },
+  {
+   "nombre": "Dinero en garantía",
+   "clave": "garantia",
+   "unidad": "%",
+   "vendedor": 0,
+   "tu": 15,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "No competencia",
+   "clave": "competencia",
+   "unidad": "anos",
+   "vendedor": 0,
+   "tu": 2,
+   "acuerdo": 1
+  }
+ ],
+ "reclamo": 0.3,
+ "rondas": {
+  "tipo": "lista",
+  "tu": [],
+  "otro": []
+ },
+ "condiciones": [
+  {
+   "nombre": "Local",
+   "que": "Renta firmada por cinco años",
+   "listo": 1
+  },
+  {
+   "nombre": "Médico",
+   "que": "Acepta quedarse dos años",
+   "listo": 1
+  },
+  {
+   "nombre": "Permisos",
+   "que": "Avisos al día para operar",
+   "listo": 1
+  },
+  {
+   "nombre": "Tu crédito",
+   "que": "El banco deposita",
+   "listo": 1
+  }
+ ],
+ "entregas": [
+  {
+   "nombre": "Equipo",
+   "que": "Inventario firmado y factura"
+  },
+  {
+   "nombre": "Empleados",
+   "que": "Aviso de que cambia el patrón"
+  },
+  {
+   "nombre": "Local",
+   "que": "Llaves y renta a tu nombre"
+  }
+ ],
+ "notas": {
+  "tesis": [
+   [
+    "Compra",
+    "Clínicas con dos médicos o más"
+   ],
+   [
+    "No compra",
+    "Consultorios de un solo médico"
+   ],
+   [
+    "La opera",
+    "El médico que vende, por dos años"
+   ]
+  ],
+  "ventana": [
+   [
+    "Señal",
+    "Dejó de renovar sus aparatos"
+   ],
+   [
+    "Preséntate",
+    "Desde los 55, sin hablar de precio"
+   ],
+   [
+    "Se enfría",
+    "Cuando un hijo toma la clínica"
+   ]
+  ],
+  "mapa": [
+   [
+    "Mes 1",
+    "El médico que ya vendió te lo presenta"
+   ],
+   [
+    "Mes 4",
+    "Preguntas por su plan de retiro"
+   ],
+   [
+    "Mes 8",
+    "Comes con el dueño y su pareja"
+   ]
+  ],
+  "planb": [
+   [
+    "El suyo",
+    "Seguir trabajando o dejársela a un hijo"
+   ],
+   [
+    "Para mejorarlo",
+    "Negocia con 15 dueños a la vez"
+   ]
+  ],
+  "estructura": [
+   [
+    "Escoge",
+    "Activos: no hay acciones"
+   ],
+   [
+    "Con capital",
+    "Sirve si el médico quiere seguir de socio"
+   ],
+   [
+    "Cuidado con",
+    "Los empleados pasan con su antigüedad"
+   ]
+  ],
+  "pago": [
+   [
+    "Encontró",
+    "El local es del dueño y no se cobra renta"
+   ],
+   [
+    "EBITDA",
+    "$1.6 sin renta, $1.4 si la paga"
+   ],
+   [
+    "A las otras",
+    "$70 al cierre y hasta $30 después, de cada $100"
+   ],
+   [
+    "Se cancela si",
+    "Los médicos se van con el dueño"
+   ]
+  ],
+  "cheque": [
+   [
+    "Deudas",
+    "Las que no asumes se quedan con el vendedor"
+   ],
+   [
+    "Medicinas",
+    "Se cuentan ese día y se pagan aparte"
+   ]
+  ]
+ },
+ "escala": {
+  "rutas": [
+   0,
+   60,
+   25
+  ],
+  "planb": [
+   5,
+   11,
+   2
+  ],
+  "tope": [
+   0,
+   12,
+   3
+  ],
+  "revision": [
+   0,
+   10,
+   5
+  ]
+ },
+ "revision_t": {
+  "que": "Máximo que puedes pagar por esa clínica",
+  "n": "Si paga renta"
+ },
+ "supuestos": [],
+ "pendientes": [],
+ "tratos": [
+  {
+   "nombre": "Clínica 1",
+   "pide": 5.8,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 2",
+   "pide": 6.4,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 3",
+   "pide": 6.9,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 4",
+   "pide": 7.2,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 5",
+   "pide": 7.5,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 6",
+   "pide": 7.7,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 7",
+   "pide": 7.9,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 8",
+   "pide": 8.1,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 9",
+   "pide": 8.3,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 10",
+   "pide": 8.5,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 11",
+   "pide": 8.7,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 12",
+   "pide": 8.9,
+   "revisada": 1
+  },
+  {
+   "nombre": "Clínica 13",
+   "pide": 9.8,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 14",
+   "pide": 10.4,
+   "revisada": 0
+  },
+  {
+   "nombre": "Clínica 15",
+   "pide": 11.2,
+   "revisada": 0
+  }
+ ]
+}

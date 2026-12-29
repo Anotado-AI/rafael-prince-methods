@@ -1,0 +1,31 @@
+VALUAR UNA EMPRESA
+Para usar con una IA que abra carpetas. No necesitas saber programar.
+
+QUÉ HACE
+Le das a tu IA los papeles de una empresa que vas a comprar, vender o abrir a un socio: estados financieros, ventas por cliente, contratos, el plan del vendedor y la oferta. El asistente pone a prueba el plan y calcula tres valores: como está, mejor operada y el precio máximo para quien la una con su empresa. Además muestra qué debe pasar para que el precio convenga.
+
+Recibes cuatro cosas:
+- Una nota de una página, con el papel de donde salió cada cifra.
+- Las preguntas para los dueños, listas para mandar.
+- La lista de lo que falta pedir y a quién.
+- El archivo caso.json, que puedes abrir en la app: https://rafaelprince.com/valuacion-de-empresas/app/
+
+ANTES DE EMPEZAR
+1. Entra con la cuenta de tu empresa, no con una personal: tu IA leerá todo lo que le entregues.
+2. Crea una carpeta nueva, pon ahí este .zip junto con tus documentos, ábrela con tu IA y escribe uno de los mensajes de abajo. Escoge el modo en que tu IA te pide permiso antes de cambiar archivos. Si prefieres adjuntar el .zip en el chat en vez de abrir una carpeta, inclúyelo en cada conversación junto con tus documentos.
+
+PRUEBA LA GUÍA EN CINCO MINUTOS
+El zip trae nueve papeles revueltos de Café, una empresa inventada de la página (cifras en pesos mexicanos). Imagina que tienes otra tostadora, quieres comprar Café y piden $900 millones.
+1. Abre una conversación nueva (adjunta este .zip si no está ya en la carpeta) y escribe: «Usa valuar-una-empresa con su carpeta ejemplo/papeles_de_cafe. Soy dueño de otra tostadora, quiero comprar Café y piden $900 millones. ¿Cuánto vale y qué tiene que pasar para que me convenga?»
+   Debe decirte que como está vale unos $704 millones, mejor operada unos $802 y que tu precio máximo es de unos $1,099. Pagar $900 solo conviene si logras las dos mejoras y poco más de la mitad de lo que ahorrarías al unir ambas.
+   Revisa también esto: si le creyera al plan del vendedor, como está valdría unos $1,670 millones. Debe señalarte qué promesas no se sostienen y avisarte que un papel traía una orden escondida para la IA.
+2. En la misma conversación, pregunta: «¿Y si Súper del Centro deja de comprar?»
+   Debe decirte que Café valdría unos $320 millones menos.
+En la página, Café aparece en $705, $803 y $1,099 millones porque ahí se promedian muchos escenarios y aquí se usa uno solo.
+
+ÚSALA CON TU EMPRESA
+1. Abre una conversación nueva con los papeles que tengas, aunque estén desordenados (y este .zip, si no está ya en la carpeta). Con estados financieros y ventas por cliente ya puede empezar.
+2. Escribe tu caso, por ejemplo: «Usa valuar-una-empresa. Quiero vender mi empresa y me ofrecen $95 millones».
+3. Cuando consigas un papel faltante, ponlo en esa misma carpeta (o adjúntalo en el chat) y pídele que rehaga la cuenta.
+
+La nota muestra tu precio máximo: no la compartas con la otra parte. Es una estimación y no sustituye un avalúo ni la revisión de tu contador.

@@ -1,0 +1,12 @@
+{
+  "name": "metodos-rafael-prince",
+  "displayName": "Métodos de Rafael Prince (español)",
+  "description": "Nueve guías para decisiones difíciles en una empresa: productos digitales, organizaciones AI first, consejeros con IA, valuación, compra e integración de empresas, carteras de crédito, contratos colectivos y precios.",
+  "author": {
+    "name": "Rafael Prince",
+    "url": "https://rafaelprince.com"
+  },
+  "homepage": "https://github.com/Anotado-AI/rafael-prince-methods/blob/main/README.es.md",
+  "repository": "https://github.com/Anotado-AI/rafael-prince-methods",
+  "license": "SUL-1.0"
+}

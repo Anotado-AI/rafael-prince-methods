@@ -1,0 +1,723 @@
+{
+ "id": "paqueteria",
+ "nombre": "Paquetería",
+ "busca": "El software que calcula las rutas",
+ "vende": "Los fundadores y un fondo",
+ "una": "",
+ "varias": "",
+ "dibujo": "paqueteria",
+ "cuantas": 1,
+ "al_ano": 12,
+ "mes_compra": 28,
+ "tasa": 12,
+ "crece": 2,
+ "impuesto": 30,
+ "mide": "Ahorro en reparto, millones de pesos al año",
+ "hoy": 0,
+ "llega": 34,
+ "serie": [
+  0,
+  0,
+  0,
+  22,
+  31,
+  34,
+  34,
+  34,
+  34,
+  34,
+  34
+ ],
+ "opciones": [
+  {
+   "nombre": "Hacerlo",
+   "tarda": 6,
+   "costo": 125,
+   "cada_ano": 0,
+   "llega": 26,
+   "deja": 12.6,
+   "dinero": [
+    0,
+    -17.5,
+    -24.5,
+    -24.5,
+    -21,
+    1.4,
+    7,
+    10.5,
+    11.9,
+    12.6,
+    12.6
+   ],
+   "valor": "",
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    18,
+    23,
+    25,
+    26,
+    26
+   ]
+  },
+  {
+   "nombre": "Rentarlo",
+   "tarda": 1,
+   "costo": 7,
+   "cada_ano": 1,
+   "llega": 8,
+   "deja": 0.7,
+   "dinero": [
+    0,
+    3.5,
+    6.3,
+    6.3,
+    5.6,
+    4.2,
+    2.8,
+    1.4,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "valor": "",
+   "serie": [
+    0,
+    12,
+    16,
+    16,
+    15,
+    13,
+    11,
+    9,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "ebitda": 20,
+ "sola": 150,
+ "sola_nota": "Con los clientes que ya tiene",
+ "razones": [
+  {
+   "nombre": "Menos gasolina",
+   "anual": 15.6,
+   "vale": 85,
+   "responsable": "Jefe de flotilla",
+   "nota": "12% menos en 900 camionetas"
+  },
+  {
+   "nombre": "Menos horas",
+   "anual": 18.1,
+   "vale": 100,
+   "responsable": "Jefe de reparto",
+   "nota": "6% menos horas de reparto"
+  }
+ ],
+ "integrar": 35,
+ "integrar_nota": "Bonos para que el personal siga",
+ "quedas": 40,
+ "credito": {
+  "propio": 140,
+  "comprado": 20,
+  "debes": 248,
+  "veces": 2.5
+ },
+ "deuda_nota": "",
+ "embudo": {
+  "que": "proveedores de software",
+  "total": 70,
+  "fin": "compra",
+  "de": "Los 4 finalistas",
+  "no": "Falló",
+  "si": "Sigue"
+ },
+ "filtros": [
+  {
+   "por": "solo rastrean, no calculan rutas",
+   "salen": 44,
+   "agenda": 0
+  },
+  {
+   "por": "no son dueños de su código",
+   "salen": 15,
+   "agenda": 0
+  },
+  {
+   "por": "ya los usan tus competidores",
+   "salen": 7,
+   "agenda": 0
+  },
+  {
+   "por": "fallaron con tus datos",
+   "salen": 3,
+   "agenda": 0
+  }
+ ],
+ "criterios": [
+  {
+   "nombre": "Ahorro en la prueba",
+   "peso": 35
+  },
+  {
+   "nombre": "Código propio",
+   "peso": 25
+  },
+  {
+   "nombre": "Personal sigue",
+   "peso": 20
+  },
+  {
+   "nombre": "Precio",
+   "peso": 10
+  },
+  {
+   "nombre": "Se vende hoy",
+   "peso": 10
+  }
+ ],
+ "candidatas": [
+  {
+   "nombre": "Monterrey",
+   "notas": [
+    5,
+    5,
+    3,
+    4,
+    4
+   ],
+   "sigue": 1,
+   "anos": 4.7
+  },
+  {
+   "nombre": "Guadalajara",
+   "notas": [
+    2,
+    5,
+    4,
+    4,
+    3
+   ],
+   "sigue": 0,
+   "anos": 3.2
+  },
+  {
+   "nombre": "Querétaro",
+   "notas": [
+    2,
+    4,
+    4,
+    5,
+    4
+   ],
+   "sigue": 0,
+   "anos": 2.1
+  },
+  {
+   "nombre": "Mérida",
+   "notas": [
+    1,
+    4,
+    5,
+    4,
+    3
+   ],
+   "sigue": 0,
+   "anos": 8.4
+  }
+ ],
+ "ventana": {
+  "que": "Años que lleva cada empresa con su fondo",
+  "x": "Años desde la primera inversión",
+  "ini": 2,
+  "fin": 5,
+  "banda": [
+   "Preséntate aquí",
+   "a los 5 años ya se vendió la mitad"
+  ],
+  "nota": "",
+  "grupos": []
+ },
+ "personas": [
+  {
+   "nombre": "Cliente en común",
+   "papel": "presenta",
+   "hoy": 3,
+   "oferta": 3,
+   "como": "Ya lo conoces"
+  },
+  {
+   "nombre": "Jefe de reparto",
+   "papel": "influye",
+   "hoy": 2,
+   "oferta": 3,
+   "como": "Lo buscas tú"
+  },
+  {
+   "nombre": "Fundador que dirige",
+   "papel": "influye",
+   "hoy": 2,
+   "oferta": 3,
+   "como": "Te lo presenta el cliente"
+  },
+  {
+   "nombre": "Quien escribió el código",
+   "papel": "veto",
+   "hoy": 0,
+   "oferta": 2,
+   "como": "Te lo presenta el fundador"
+  },
+  {
+   "nombre": "Socio del fondo",
+   "papel": "firma",
+   "hoy": 0,
+   "oferta": 2,
+   "como": "Te lleva el fundador"
+  }
+ ],
+ "proceso": {
+  "como": "directo",
+  "que": "Mes en que empieza cada etapa",
+  "nota": "Trato directo, con una prueba pagada",
+  "etapas": [
+   {
+    "cifra": "Mes 0",
+    "docs": "Demo, confidencialidad y prueba pagada",
+    "sabes": "Cuánto ahorra en una ciudad",
+    "obliga": "A pagar la prueba",
+    "objeto": "prueba",
+    "nivel": 2
+   },
+   {
+    "cifra": "Mes 16",
+    "docs": "Carta de intención (LOI)",
+    "sabes": "Cuánto pide el fondo",
+    "obliga": "A pagar tus gastos, y ellos te esperan",
+    "objeto": "carta",
+    "nivel": 2
+   },
+   {
+    "cifra": "Mes 17",
+    "docs": "Cuarto de datos (data room)",
+    "sabes": "De quién es el código",
+    "obliga": "A pagar la revisión",
+    "objeto": "archivo",
+    "nivel": 3
+   },
+   {
+    "cifra": "Mes 22",
+    "docs": "Ajuste de valor y contrato",
+    "sabes": "Quién del personal se queda",
+    "obliga": "A comprar, si se cumple lo pactado",
+    "objeto": "contrato",
+    "nivel": 4
+   }
+  ]
+ },
+ "forma": "acciones",
+ "sin_acciones": 0,
+ "piezas": [
+  {
+   "nombre": "Contratos de clientes",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Código y personal",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Deudas y demandas",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Impuestos atrasados",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  }
+ ],
+ "fiscal": {
+  "base": "",
+  "anos": 15,
+  "impuesto": 30
+ },
+ "carta": {
+  "precio": 180,
+  "nota": "por comprobar",
+  "que": "Carta de intención (LOI)",
+  "renglones": [
+   {
+    "nombre": "Qué compra",
+    "dice": "Todas las acciones",
+    "obliga": 0
+   },
+   {
+    "nombre": "Exclusividad",
+    "dice": "60 días, prorrogables",
+    "obliga": 1
+   },
+   {
+    "nombre": "Confidencialidad",
+    "dice": "Sigue vigente",
+    "obliga": 1
+   },
+   {
+    "nombre": "Gastos",
+    "dice": "Cada quien los suyos",
+    "obliga": 1
+   },
+   {
+    "nombre": "Ley y tribunales",
+    "dice": "México",
+    "obliga": 1
+   }
+  ]
+ },
+ "hallazgos": [
+  {
+   "area": "Finanzas",
+   "que": "Los $20 de EBITDA son ciertos",
+   "destino": "nada",
+   "haces": "El precio queda igual",
+   "monto": "",
+   "responsable": ""
+  },
+  {
+   "area": "Fiscal",
+   "que": "Hay $2 millones de IVA en disputa",
+   "destino": "garantia",
+   "haces": "Si se pierden, los paga el vendedor",
+   "monto": 2,
+   "responsable": "Fiscalista"
+  },
+  {
+   "area": "Legal",
+   "que": "Dos clientes deben aceptar al nuevo dueño",
+   "destino": "condicion",
+   "haces": "Firman antes del cierre",
+   "monto": "",
+   "responsable": "Abogados"
+  },
+  {
+   "area": "Personal",
+   "que": "Dos programadores dudan en quedarse",
+   "destino": "garantia",
+   "haces": "Pagas $25 de cada $100 si el software cumple",
+   "monto": 57.5,
+   "responsable": "Jefe de reparto"
+  },
+  {
+   "area": "Código",
+   "que": "Dos programadores aún no lo ceden",
+   "destino": "condicion",
+   "haces": "Lo ceden antes del cierre",
+   "monto": "",
+   "responsable": "Abogados"
+  }
+ ],
+ "pagos": [
+  {
+   "nombre": "garantía",
+   "corto": "Garantía",
+   "mes": 18,
+   "oferta": 10,
+   "final": 10,
+   "tipo": "garantia"
+  },
+  {
+   "nombre": "si el software cumple",
+   "corto": "Si cumple",
+   "mes": 24,
+   "oferta": 10,
+   "final": 25,
+   "tipo": "si"
+  }
+ ],
+ "precio": 230,
+ "deuda": 18,
+ "caja": 6,
+ "faltante": 3,
+ "contratos": [
+  {
+   "nombre": "Compraventa (SPA)",
+   "con": "El fondo y los fundadores",
+   "asegura": "La empresa y sus declaraciones",
+   "dibujo": "contrato",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "Cesión del código",
+   "con": "Los dos programadores",
+   "asegura": "Derechos sobre el código previo",
+   "dibujo": "contrato",
+   "vendedor": 0,
+   "listo": 0
+  },
+  {
+   "nombre": "Visto bueno",
+   "con": "Dos clientes",
+   "asegura": "Que sigan con el nuevo dueño",
+   "dibujo": "carta",
+   "vendedor": 0,
+   "listo": 0
+  },
+  {
+   "nombre": "Garantía (escrow)",
+   "con": "Los vendedores y un banco",
+   "asegura": "$23 durante 18 meses",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 1
+  },
+  {
+   "nombre": "Puestos y bonos",
+   "con": "El fundador y tres programadores",
+   "asegura": "Que al personal le convenga quedarse",
+   "dibujo": "contrato",
+   "vendedor": 0,
+   "listo": 1
+  },
+  {
+   "nombre": "No competencia",
+   "con": "Los fundadores",
+   "asegura": "Dos años sin competir en México",
+   "dibujo": "carta",
+   "vendedor": 1,
+   "listo": 1
+  }
+ ],
+ "clausulas": [
+  {
+   "nombre": "Tope de lo que te regresa",
+   "clave": "tope",
+   "unidad": "%",
+   "vendedor": 5,
+   "tu": 20,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "Tiempo para reclamar",
+   "clave": "plazo",
+   "unidad": "meses",
+   "vendedor": 12,
+   "tu": 24,
+   "acuerdo": 18
+  },
+  {
+   "nombre": "Deducible",
+   "clave": "desde",
+   "unidad": "%",
+   "vendedor": 1,
+   "tu": 0.25,
+   "acuerdo": 0.5
+  },
+  {
+   "nombre": "Dinero en garantía",
+   "clave": "garantia",
+   "unidad": "%",
+   "vendedor": 5,
+   "tu": 15,
+   "acuerdo": 10
+  },
+  {
+   "nombre": "No competencia",
+   "clave": "competencia",
+   "unidad": "anos",
+   "vendedor": 0,
+   "tu": 3,
+   "acuerdo": 2
+  }
+ ],
+ "reclamo": 4,
+ "rondas": {
+  "tipo": "directo",
+  "tu": [
+   180,
+   205,
+   220,
+   230
+  ],
+  "otro": [
+   315,
+   280,
+   250,
+   230
+  ]
+ },
+ "condiciones": [
+  {
+   "nombre": "Código",
+   "que": "Los dos programadores lo ceden",
+   "listo": 0
+  },
+  {
+   "nombre": "Clientes",
+   "que": "Dos aceptan al nuevo dueño",
+   "listo": 0
+  },
+  {
+   "nombre": "Competencia",
+   "que": "Confirman que no requiere permiso",
+   "listo": 1
+  },
+  {
+   "nombre": "Tu crédito",
+   "que": "El banco deposita",
+   "listo": 1
+  }
+ ],
+ "entregas": [
+  {
+   "nombre": "Acciones",
+   "que": "Endosadas, entregadas y registradas"
+  },
+  {
+   "nombre": "Impuestos",
+   "que": "ISR retenido a los fundadores"
+  },
+  {
+   "nombre": "Mando",
+   "que": "Consejo, poderes y claves nuevas"
+  }
+ ],
+ "notas": {
+  "tesis": [
+   [
+    "Compra",
+    "Software que calcula rutas, con su personal"
+   ],
+   [
+    "No compra",
+    "Software que solo rastrea camiones"
+   ],
+   [
+    "La opera",
+    "El fundador, por tres años"
+   ]
+  ],
+  "ventana": [
+   [
+    "Señal",
+    "El fondo ya reúne dinero para uno nuevo"
+   ],
+   [
+    "Preséntate",
+    "Como cliente, desde el año 2"
+   ],
+   [
+    "Se enfría",
+    "Cuando entra un fondo nuevo"
+   ]
+  ],
+  "mapa": [
+   [
+    "Mes 1",
+    "Tu cliente te presenta al fundador"
+   ],
+   [
+    "Mes 3",
+    "Contratas una prueba en una ciudad"
+   ],
+   [
+    "Mes 9",
+    "Comes con quien escribió el código"
+   ]
+  ],
+  "planb": [
+   [
+    "El suyo",
+    "Seguir con sus clientes o traer otro fondo"
+   ],
+   [
+    "Para mejorarlo",
+    "Cotiza la renta con otro proveedor"
+   ]
+  ],
+  "estructura": [
+   [
+    "Escoge",
+    "Acciones: los contratos siguen"
+   ],
+   [
+    "Con capital",
+    "El fondo quiere salirse y no cobraría"
+   ],
+   [
+    "Cuidado con",
+    "Que el código sea de la empresa"
+   ]
+  ],
+  "pago": [
+   [
+    "EBITDA",
+    "$20 reportados y $20 reales: el precio no baja"
+   ],
+   [
+    "Al cierre",
+    "Se descuentan los anticipos de sus clientes"
+   ],
+   [
+    "Garantía",
+    "10% por 18 meses, por si reclaman el código"
+   ],
+   [
+    "Se cancela si",
+    "El código no es de la empresa"
+   ]
+  ],
+  "cheque": [
+   [
+    "Capital de trabajo",
+    "Hay menos inventario y cobros de lo normal"
+   ],
+   [
+    "Impuestos",
+    "Cada socio paga los suyos"
+   ]
+  ]
+ },
+ "escala": {
+  "rutas": [
+   0,
+   40,
+   20
+  ],
+  "ventana": [
+   0,
+   10,
+   2
+  ],
+  "marcas": [
+   0,
+   2,
+   5,
+   8,
+   10
+  ],
+  "planb": [
+   100,
+   340,
+   60
+  ],
+  "tope": [
+   150,
+   330,
+   50
+  ]
+ },
+ "revision_t": {},
+ "supuestos": [],
+ "pendientes": []
+}

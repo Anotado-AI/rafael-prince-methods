@@ -1,0 +1,13 @@
+{
+ "formato": "valuar-una-empresa/1", "unidad": "millones", "moneda": "MXN", "fecha": null, "ejemplo": null, "para": null,
+ "empresa": {"nombre": null, "que_hace": null, "sector": null},
+ "negocio": {"ventas": null, "crece_cantidad_pct": null, "crece_precio_pct": null, "crece_despues_pct": null, "mercado_crece_pct": null, "cliente_mayor_pct": null, "cliente_mayor_deja_pct": null, "se_va_con_el_dueno_pct": null, "por_que_se_quedan": null, "protege": null},
+ "efectivo": {"utilidad_operacion": null, "depreciacion": null, "ajustes": null, "ebitda": null, "ebitda_en_10_anos_pct": null, "costos_fijos": null, "invierte_al_ano": null, "obras": [], "por_cobrar": null, "inventario": null, "por_pagar": null, "anticipos": null, "otros_de_trabajo": null},
+ "valor": {"tasa_pct": null, "deuda": null, "caja_libre": null, "pasivos_laborales": null, "capital_al_cierre": null, "inmuebles_aparte": null, "impuestos_y_gastos_de_la_venta": null},
+ "precio": {"monto": null, "incluye_deuda": null},
+ "mejoras": [],
+ "comprador": null,
+ "socio": null,
+ "falta": [],
+ "fuentes": {}
+}

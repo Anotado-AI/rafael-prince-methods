@@ -1,0 +1,236 @@
+{
+ "id": "tuya",
+ "currency": "dollars",
+ "name": "",
+ "target": "",
+ "purchase_month": "",
+ "rate": 12,
+ "growth": 3,
+ "measure": "",
+ "reaches": "",
+ "paths": [],
+ "ebitda": "",
+ "stand_alone": "",
+ "calculation": {
+  "investment": "",
+  "working_capital": "",
+  "ramp": ""
+ },
+ "reasons": [],
+ "integration": "",
+ "minimum_gain": "",
+ "funnel": {
+  "what": "",
+  "total": "",
+  "end": ""
+ },
+ "filters": [],
+ "criteria": [
+  {
+   "name": "Fits the thesis",
+   "weight": 40
+  },
+  {
+   "name": "Price",
+   "weight": 20
+  },
+  {
+   "name": "For sale today",
+   "weight": 20
+  },
+  {
+   "name": "Team",
+   "weight": 20
+  }
+ ],
+ "candidates": [],
+ "window": {
+  "what": "",
+  "axis": "",
+  "from": "",
+  "end": "",
+  "band": []
+ },
+ "people": [],
+ "process": {
+  "how": "direct",
+  "stages": []
+ },
+ "deal_form": "stock",
+ "pieces": [
+  {
+   "name": "Customer contracts",
+   "stock": 1,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Employees",
+   "stock": 1,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Debts and lawsuits",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  },
+  {
+   "name": "Unpaid taxes",
+   "stock": 1,
+   "assets": 1,
+   "type": "bad"
+  }
+ ],
+ "letter": {
+  "price": "",
+  "note": "to be confirmed",
+  "lines": [
+   {
+    "name": "What it buys",
+    "says": "All the stock",
+    "binds": 0
+   },
+   {
+    "name": "Exclusivity",
+    "says": "To be agreed",
+    "binds": 1
+   },
+   {
+    "name": "Confidentiality",
+    "says": "Still in force",
+    "binds": 1
+   },
+   {
+    "name": "Costs",
+    "says": "Each side pays its own",
+    "binds": 1
+   },
+   {
+    "name": "Law and courts",
+    "says": "To be agreed",
+    "binds": 1
+   }
+  ]
+ },
+ "findings": [
+  {
+   "area": "Finance",
+   "what": "",
+   "goes_to": "nothing",
+   "action": ""
+  },
+  {
+   "area": "Tax",
+   "what": "",
+   "goes_to": "nothing",
+   "action": ""
+  },
+  {
+   "area": "Legal",
+   "what": "",
+   "goes_to": "nothing",
+   "action": ""
+  },
+  {
+   "area": "Team",
+   "what": "",
+   "goes_to": "nothing",
+   "action": ""
+  },
+  {
+   "area": "Operations",
+   "what": "",
+   "goes_to": "nothing",
+   "action": ""
+  }
+ ],
+ "payments": [
+  {
+   "name": "escrow",
+   "short": "Escrow",
+   "month": 18,
+   "at_offer": 10,
+   "final": 10,
+   "type": "escrow"
+  }
+ ],
+ "price": "",
+ "debt": "",
+ "cash": "",
+ "shortfall": "",
+ "contracts": [
+  {
+   "name": "Purchase agreement",
+   "with": "The seller",
+   "covers": "What you buy and what the seller represents",
+   "seller_side": 1
+  },
+  {
+   "name": "Escrow",
+   "with": "The seller and a bank",
+   "covers": "The money held back",
+   "seller_side": 1
+  },
+  {
+   "name": "Non-compete",
+   "with": "The seller",
+   "covers": "Not to open a competing business",
+   "seller_side": 1
+  }
+ ],
+ "clauses": [
+  {
+   "name": "Cap on what you can claim",
+   "key": "cap",
+   "measure_unit": "%"
+  },
+  {
+   "name": "Time to claim",
+   "key": "period",
+   "measure_unit": "months"
+  },
+  {
+   "name": "Deductible",
+   "key": "deductible",
+   "measure_unit": "%"
+  },
+  {
+   "name": "Money in escrow",
+   "key": "escrow",
+   "measure_unit": "%"
+  },
+  {
+   "name": "Non-compete",
+   "key": "non_compete",
+   "measure_unit": "years"
+  }
+ ],
+ "claim": "",
+ "rounds": {
+  "type": "direct",
+  "you": [],
+  "other": []
+ },
+ "conditions": [
+  {
+   "name": "Your loan",
+   "what": "The bank wires the funds",
+   "done": 0
+  }
+ ],
+ "handover": [
+  {
+   "name": "Stock",
+   "what": "Endorsed and recorded"
+  },
+  {
+   "name": "Control",
+   "what": "New board, powers, and passwords"
+  }
+ ],
+ "notes": {},
+ "assumptions": [],
+ "requests": []
+}

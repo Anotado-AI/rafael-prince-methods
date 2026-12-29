@@ -1,0 +1,41 @@
+{
+ "situacion": "descuento",
+ "empresa": "Espuma Clara",
+ "producto": "jabón líquido de 3 litros",
+ "unidad": "botella",
+ "cliente": "Súper Nogal",
+ "competidor": "la otra marca",
+ "periodo": "trimestre",
+ "moneda": "MXN",
+ "fecha": "10 de diciembre de 2026",
+ "pago_pedido": "factura",
+ "datos": {
+  "lista": {"valor": 82, "de": "lista_y_descuentos.csv, renglón 3"},
+  "descuentos": [
+   {"nombre": "Por volumen", "monto": 4.10, "de": "lista_y_descuentos.csv, renglón 4"},
+   {"nombre": "Por pronto pago", "monto": 1.64, "de": "lista_y_descuentos.csv, renglón 5"},
+   {"nombre": "Por entrega en su bodega", "monto": 2.26, "de": "lista_y_descuentos.csv, renglón 6"}
+  ],
+  "precio_publico": {"valor": 116, "de": "correo_comprador.txt, primer párrafo; ventas_por_tienda.csv da lo mismo"},
+  "iva": {"valor": 0.16, "supuesto": "El precio de la tienda trae IVA y la lista dice «Sin IVA»"},
+  "costo": {"valor": 40, "de": "correo_finanzas.txt, primer párrafo, sin renta, sueldos ni depreciación"},
+  "volumen": {"valor": 1420000, "supuesto": "La venta normal de las 12 tiendas de la muestra, por 180 tiendas y 13 semanas"},
+  "pide": {"valor": 12, "de": "correo_comprador.txt, primer párrafo"},
+  "precio_prometido": {"valor": 99, "de": "correo_comprador.txt, primer párrafo"},
+  "ofreces": {"valor": null},
+  "alza": {"valor": 0.57, "supuesto": "La promoción de septiembre en ventas_por_tienda.csv, ya sin cabecera ni compra adelantada; son solo 8 tiendas"},
+  "alza_con_precio": {"valor": 99, "de": "ventas_por_tienda.csv, semana del 31 de agosto"},
+  "traslado": {"valor": "(116-109.90)/1.16/8", "supuesto": "En junio se pagaron $8 en factura (convenio_2026.txt, Anexo B) y el precio bajó de $116 a $109.90; es una sola promoción"},
+  "del_competidor": {"valor": 0.30, "supuesto": "Criterio prudente: no hay venta de la otra marca"}
+ },
+ "prueba": {"donde": "40 tiendas de la zona centro", "dura": "cuatro semanas", "decide": "la Dirección Comercial"},
+ "contradicciones": [
+  {"texto": "El comprador dice que septiembre subió 80% por el puro precio. En las ocho tiendas promedió 71%: 84% con cabecera y 63% sin cabecera; al descontar cerca de 7% de compras adelantadas en las tiendas sin cabecera, el puro precio aportó 57%", "fuente": "ventas_por_tienda.csv"},
+  {"texto": "Dice que es la misma promoción. En septiembre se pagó por botella vendida a $99, no en factura", "fuente": "convenio_2026.txt, Anexo B"},
+  {"texto": "Dice que un trimestre normal vende 1.6 millones de botellas. La muestra da 1.42", "fuente": "ventas_por_tienda.csv"}
+ ],
+ "faltan": [
+  {"dato": "Venta de la otra marca en las tiendas de la promoción", "a_quien": "Súper Nogal", "decide_que": "Dice cuánta de la venta extra sale de ella y si va a responder"},
+  {"dato": "Facturas de la cabecera de junio y septiembre", "a_quien": "Mercadotecnia", "decide_que": "Confirma si de verdad va por cuenta de la cadena"}
+ ]
+}

@@ -1,0 +1,17 @@
+The 12 files the seller sent over (hand-picked by them)
+
+loan | contract | note | ID | disbursement | remarks
+20002 | yes | yes | ok | transfer ok |
+25003 | yes | yes | ok | transfer ok | proof of address out of date
+24042 | yes | yes | ok | ok |
+23514 | yes | yes | ok | ok |
+29010 | yes | “in process” | ok | ok | they say the previous lender holds the note
+22399 | yes | yes | ok | ok | 5 payments left
+23288 | yes | yes | ok | ok | no proof of income. signed off by the head of sales agents
+23018 | yes | yes | ok | ok | has a MODIFICATION AGREEMENT from March 2026: “past-due payments moved to end of term”. nothing on the tape
+27304 | yes | yes | ok | ok | another one just like it, March 2026
+26308 | yes | yes | signature doesn’t match | ok |
+25316 | yes | yes | ok | no transfer. says “applied to pay off 21049” | same borrower
+28155 | yes | yes | ok | to someone else’s account (wife?) |
+
+The 200 we drew ourselves are in expedientes.csv

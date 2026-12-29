@@ -1,0 +1,760 @@
+{
+ "id": "botanas",
+ "name": "Snacks",
+ "target": "A brand already in Texas supermarkets",
+ "seller": "A corporation",
+ "unit": "",
+ "units": "",
+ "drawing": "botanas",
+ "how_many": 1,
+ "per_year": 12,
+ "purchase_month": 24,
+ "rate": 11,
+ "growth": 3.5,
+ "tax": 30,
+ "measure": "Texas sales, million pesos a year",
+ "today": 0,
+ "reaches": 980,
+ "series": [
+  0,
+  0,
+  700,
+  735,
+  772,
+  810,
+  850,
+  890,
+  925,
+  955,
+  980
+ ],
+ "paths": [
+  {
+   "name": "From scratch",
+   "takes": 7,
+   "cost": 420,
+   "every_year": 0,
+   "reaches": 320,
+   "leaves": 32,
+   "money": [
+    0,
+    -69,
+    -77.5,
+    -75,
+    -61.5,
+    -42,
+    -17,
+    3,
+    17,
+    30,
+    32
+   ],
+   "value": "",
+   "series": [
+    0,
+    10,
+    25,
+    50,
+    85,
+    130,
+    180,
+    230,
+    270,
+    300,
+    320
+   ]
+  },
+  {
+   "name": "Distributor",
+   "takes": 2,
+   "cost": 10,
+   "every_year": 0,
+   "reaches": 170,
+   "leaves": 6.8,
+   "money": [
+    -10,
+    1.6,
+    3.2,
+    4.4,
+    5.2,
+    5.8,
+    6.2,
+    6.4,
+    6.6,
+    6.72,
+    6.8
+   ],
+   "value": "",
+   "series": [
+    0,
+    40,
+    80,
+    110,
+    130,
+    145,
+    155,
+    160,
+    165,
+    168,
+    170
+   ]
+  }
+ ],
+ "ebitda": 90,
+ "stand_alone": 610,
+ "stand_alone_note": "About 6.8 times $90 EBITDA",
+ "reasons": [
+  {
+   "name": "Your own plant",
+   "yearly": "",
+   "worth": 240,
+   "owner": "Head of manufacturing",
+   "note": "Production moves to your plant"
+  },
+  {
+   "name": "Your brands in stores",
+   "yearly": "",
+   "worth": 260,
+   "owner": "Export manager",
+   "note": "They enter with the acquired brand"
+  }
+ ],
+ "integration": 90,
+ "integration_note": "Moving, labels, and systems",
+ "minimum_gain": 120,
+ "loan": {
+  "own": 320,
+  "acquired": 90,
+  "owed": 600,
+  "times": 2.5
+ },
+ "debt_note": "",
+ "funnel": {
+  "what": "snack brands in Texas",
+  "total": 130,
+  "end": "for sale",
+  "of": "The 7 finalists",
+  "no": "Call list",
+  "yes": "Stays"
+ },
+ "filters": [
+  {
+   "why": "are not in supermarkets",
+   "leave": 82,
+   "call_list": 0
+  },
+  {
+   "why": "cost more than you can pay",
+   "leave": 29,
+   "call_list": 0
+  },
+  {
+   "why": "would lose shelf space under a new owner",
+   "leave": 12,
+   "call_list": 0
+  },
+  {
+   "why": "fit, but are not for sale today",
+   "leave": 5,
+   "call_list": 1
+  }
+ ],
+ "criteria": [
+  {
+   "name": "Shelf space",
+   "weight": 30
+  },
+  {
+   "name": "Fits your plant",
+   "weight": 25
+  },
+  {
+   "name": "Price",
+   "weight": 20
+  },
+  {
+   "name": "For sale today",
+   "weight": 15
+  },
+  {
+   "name": "Team",
+   "weight": 10
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Tortilla Chips, Houston",
+   "notes": [
+    5,
+    5,
+    4,
+    4,
+    3
+   ],
+   "stays": 1,
+   "years": 1.7
+  },
+  {
+   "name": "Pork Rinds, El Paso",
+   "notes": [
+    4,
+    5,
+    4,
+    4,
+    4
+   ],
+   "stays": 1,
+   "years": 2.9
+  },
+  {
+   "name": "Potato, San Antonio",
+   "notes": [
+    5,
+    4,
+    4,
+    1,
+    4
+   ],
+   "stays": 0,
+   "years": 4.6
+  },
+  {
+   "name": "Popcorn, Dallas",
+   "notes": [
+    4,
+    4,
+    3,
+    2,
+    4
+   ],
+   "stays": 0,
+   "years": 5.5
+  },
+  {
+   "name": "Peanuts, Austin",
+   "notes": [
+    4,
+    3,
+    4,
+    1,
+    3
+   ],
+   "stays": 0,
+   "years": 6.3
+  },
+  {
+   "name": "Plantain, McAllen",
+   "notes": [
+    3,
+    4,
+    4,
+    2,
+    3
+   ],
+   "stays": 0,
+   "years": 7.4
+  },
+  {
+   "name": "Tortillas, Laredo",
+   "notes": [
+    3,
+    4,
+    3,
+    1,
+    3
+   ],
+   "stays": 0,
+   "years": 8.2
+  }
+ ],
+ "window": {
+  "what": "Years each brand’s CEO has been in the job",
+  "axis": "Years since arriving",
+  "from": 0,
+  "end": 3,
+  "band": [
+   "Sells or shuts down more until year 3",
+   "Reach out in their first 100 days"
+  ],
+  "note": "",
+  "groups": []
+ },
+ "people": [
+  {
+   "name": "Former snacks head",
+   "role": "introduces",
+   "today": 3,
+   "at_offer": 3,
+   "how": "You already know them"
+  },
+  {
+   "name": "Brand manager",
+   "role": "influences",
+   "today": 1,
+   "at_offer": 2,
+   "how": "You reach out"
+  },
+  {
+   "name": "Investment banker",
+   "role": "influences",
+   "today": 2,
+   "at_offer": 3,
+   "how": "The former head introduces you"
+  },
+  {
+   "name": "The supermarket",
+   "role": "veto",
+   "today": 0,
+   "at_offer": 2,
+   "how": "The manager connects you"
+  },
+  {
+   "name": "CFO",
+   "role": "signs",
+   "today": 1,
+   "at_offer": 2,
+   "how": "The banker introduces you"
+  },
+  {
+   "name": "The board",
+   "role": "signs",
+   "today": 0,
+   "at_offer": 2,
+   "how": "The CFO connects you"
+  }
+ ],
+ "process": {
+  "how": "auction",
+  "what": "Buyers entering each stage",
+  "note": "Banker-run auction, eight months",
+  "stages": [
+   {
+    "figure": "16",
+    "docs": "Anonymous teaser and NDA",
+    "you_know": "What is for sale, not who sells",
+    "binds": "To keep it confidential",
+    "object": "ficha",
+    "level": 1
+   },
+   {
+    "figure": "8",
+    "docs": "Memorandum (CIM) and first bid",
+    "you_know": "The numbers, per the seller",
+    "binds": "To pay your costs, but price stays open",
+    "object": "memo",
+    "level": 1
+   },
+   {
+    "figure": "3",
+    "docs": "Management meeting and data room",
+    "you_know": "Which numbers are true",
+    "binds": "To pay your lawyers and accountants",
+    "object": "archivo",
+    "level": 2
+   },
+   {
+    "figure": "2 → 1",
+    "docs": "Price adjustment, final bid, and contract",
+    "you_know": "What is needed to close",
+    "binds": "To buy, if the conditions are met",
+    "object": "contrato",
+    "level": 4
+   }
+  ]
+ },
+ "deal_form": "assets",
+ "no_stock": 0,
+ "pieces": [
+  {
+   "name": "Supermarket contract",
+   "stock": 1,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Plant and staff",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  },
+  {
+   "name": "Debts and lawsuits",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  },
+  {
+   "name": "Federal taxes",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  }
+ ],
+ "tax_shield": {
+  "base": 700,
+  "years": 15,
+  "tax": 21
+ },
+ "letter": {
+  "price": 700,
+  "note": "to start",
+  "what": "First bid in the auction",
+  "lines": [
+   {
+    "name": "What it buys",
+    "says": "Brand and inventory",
+    "binds": 0
+   },
+   {
+    "name": "Exclusivity",
+    "says": "None in an auction",
+    "binds": 0
+   },
+   {
+    "name": "Confidentiality",
+    "says": "Still in force",
+    "binds": 1
+   },
+   {
+    "name": "Costs",
+    "says": "Each side pays its own",
+    "binds": 1
+   },
+   {
+    "name": "Law and courts",
+    "says": "Texas",
+    "binds": 1
+   }
+  ]
+ },
+ "findings": [
+  {
+   "area": "Finance",
+   "what": "The $90 EBITDA already covers delivery",
+   "goes_to": "nothing",
+   "action": "The price stays the same",
+   "amount": "",
+   "owner": ""
+  },
+  {
+   "area": "Tax",
+   "what": "Texas can bill you for back taxes",
+   "goes_to": "condition",
+   "action": "Get clearance for each tax",
+   "amount": "",
+   "owner": "Tax advisor"
+  },
+  {
+   "area": "Legal",
+   "what": "Supermarket contract ends in 8 months",
+   "goes_to": "condition",
+   "action": "Must renew, or no deal",
+   "amount": "",
+   "owner": "Lawyers"
+  },
+  {
+   "area": "Team",
+   "what": "No staff transfer with brand",
+   "goes_to": "nothing",
+   "action": "None",
+   "amount": "",
+   "owner": ""
+  },
+  {
+   "area": "Operations",
+   "what": "The seller runs delivery",
+   "goes_to": "escrow",
+   "action": "Hold back $12 per $100",
+   "amount": 108,
+   "owner": "Export manager"
+  }
+ ],
+ "payments": [
+  {
+   "name": "on delivery transfer",
+   "short": "Delivery",
+   "month": 12,
+   "at_offer": 0,
+   "final": 12,
+   "type": "contingent"
+  },
+  {
+   "name": "escrow",
+   "short": "Escrow",
+   "month": 18,
+   "at_offer": 10,
+   "final": 10,
+   "type": "escrow"
+  }
+ ],
+ "price": 900,
+ "debt": 0,
+ "cash": 0,
+ "shortfall": 0,
+ "contracts": [
+  {
+   "name": "Purchase (APA)",
+   "with": "The parent company",
+   "covers": "What you buy and what you don’t",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 0
+  },
+  {
+   "name": "Trademark transfer",
+   "with": "The registration holder",
+   "covers": "The brand and its customers",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 0
+  },
+  {
+   "name": "Supermarket contract",
+   "with": "The supermarket",
+   "covers": "Your shelf space",
+   "drawing": "contrato",
+   "seller_side": 0,
+   "done": 0
+  },
+  {
+   "name": "Transition (TSA)",
+   "with": "The parent company",
+   "covers": "One year of delivery",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 0
+  },
+  {
+   "name": "Escrow",
+   "with": "The seller and a bank",
+   "covers": "$90 for 18 months",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 0
+  },
+  {
+   "name": "Non-compete",
+   "with": "The parent company",
+   "covers": "One year without relaunching in Texas",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 0
+  }
+ ],
+ "clauses": [
+  {
+   "name": "Cap on what you can claim",
+   "key": "cap",
+   "measure_unit": "%",
+   "seller_side": 5,
+   "you": 15,
+   "agreed": 10
+  },
+  {
+   "name": "Time to claim",
+   "key": "period",
+   "measure_unit": "months",
+   "seller_side": 12,
+   "you": 24,
+   "agreed": 18
+  },
+  {
+   "name": "Deductible",
+   "key": "deductible",
+   "measure_unit": "%",
+   "seller_side": 1,
+   "you": 0,
+   "agreed": 0.5
+  },
+  {
+   "name": "Money in escrow",
+   "key": "escrow",
+   "measure_unit": "%",
+   "seller_side": 0,
+   "you": 15,
+   "agreed": 10
+  },
+  {
+   "name": "Non-compete",
+   "key": "non_compete",
+   "measure_unit": "years",
+   "seller_side": 0,
+   "you": 2,
+   "agreed": 1
+  }
+ ],
+ "claim": 20,
+ "rounds": {
+  "type": "auction",
+  "you": [
+   700,
+   780,
+   850,
+   900
+  ],
+  "other": [
+   680,
+   760,
+   870,
+   910,
+   960
+  ]
+ },
+ "conditions": [
+  {
+   "name": "Supermarket",
+   "what": "Renews with Snacks",
+   "done": 0
+  },
+  {
+   "name": "Taxes",
+   "what": "Texas confirms no tax due",
+   "done": 0
+  },
+  {
+   "name": "Clean title",
+   "what": "No longer secures seller debt",
+   "done": 0
+  },
+  {
+   "name": "Your loan",
+   "what": "The bank wires the funds",
+   "done": 0
+  }
+ ],
+ "handover": [
+  {
+   "name": "Brand",
+   "what": "Transfer signed, to be recorded"
+  },
+  {
+   "name": "Supermarket",
+   "what": "Contract in Snacks’ name"
+  },
+  {
+   "name": "Inventory",
+   "what": "Counted and checked that day"
+  }
+ ],
+ "notes": {
+  "thesis": [
+   [
+    "Buys",
+    "Brand with supermarket space"
+   ],
+   [
+    "Skips",
+    "Brands that only sell online"
+   ],
+   [
+    "Run by",
+    "Your export manager"
+   ]
+  ],
+  "window": [
+   [
+    "Signal",
+    "A CEO arrives from outside"
+   ],
+   [
+    "Reach out",
+    "In their first hundred days"
+   ],
+   [
+    "Goes cold",
+    "After the third year"
+   ]
+  ],
+  "map": [
+   [
+    "Month 1",
+    "Lunch with the former head"
+   ],
+   [
+    "Month 2",
+    "Give the banker your one-page thesis"
+   ],
+   [
+    "Month 8",
+    "With the seller’s permission, call the supermarket"
+   ]
+  ],
+  "plan_b": [
+   [
+    "Theirs",
+    "Keep the brand or wait for another offer"
+   ],
+   [
+    "To improve it",
+    "Line up the distributor before bidding"
+   ]
+  ],
+  "structure": [
+   [
+    "Chooses",
+    "Assets: it wants the brand and shelf space"
+   ],
+   [
+    "New equity",
+    "The parent company wants no partners"
+   ],
+   [
+    "Watch out",
+    "The supermarket must approve the change"
+   ]
+  ],
+  "payment": [
+   [
+    "EBITDA",
+    "$90, with delivery at market price"
+   ],
+   [
+    "At closing",
+    "Price drops if inventory and receivables are under $70"
+   ],
+   [
+    "Escrow",
+    "10% for 18 months, for tax and legal claims"
+   ],
+   [
+    "Called off if",
+    "The supermarket drops the brand"
+   ]
+  ],
+  "check": [
+   [
+    "Debts",
+    "What you don’t assume stays with the seller"
+   ],
+   [
+    "Inventory",
+    "Counted that day, and price drops if short"
+   ]
+  ]
+ },
+ "scale": {
+  "rutas": [
+   0,
+   1000,
+   500
+  ],
+  "window": [
+   0,
+   9,
+   3
+  ],
+  "plan_b": [
+   500,
+   1100,
+   200
+  ],
+  "tope": [
+   600,
+   1000,
+   100
+  ]
+ },
+ "review_text": {},
+ "assumptions": [],
+ "requests": []
+}

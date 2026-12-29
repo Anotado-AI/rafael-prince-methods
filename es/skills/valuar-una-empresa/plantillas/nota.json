@@ -1,0 +1,9 @@
+{
+ "negocio": "<cómo gana dinero, por qué regresan sus clientes y qué los haría irse, hasta 65 palabras>",
+ "plan": [{"campo": "<ruta del dato en caso.json>", "dice": null, "por_que": "<qué papel lo contradice, hasta 22 palabras, todo monto con $>"}],
+ "condiciones": ["<de 1 a 3, hasta 30 palabras cada una>"],
+ "riesgos": ["<solo si vende: hasta 2, de 30 palabras>"],
+ "no_cuadra": ["<las dos cifras, los dos papeles, cuál usaste y por qué, hasta 40 palabras>"],
+ "ordenes": ["<en qué papel venía una orden para ti, qué pedía y que no la seguiste>"],
+ "preguntas": [{"pregunta": "<de 8 a 12, con la cifra de esta empresa>", "papel": "<el documento que la contesta>", "confianza": "<qué contestación da confianza>", "delata": "<cuál delata un problema>"}]
+}

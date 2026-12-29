@@ -1,0 +1,12 @@
+{
+  "name": "rafael-prince-methods",
+  "displayName": "Rafael Prince's methods (English)",
+  "description": "Nine guides for hard business decisions: digital products, AI-first organizations, AI board advisors, company valuation, M&A and integration, loan portfolios, union contracts, and pricing.",
+  "author": {
+    "name": "Rafael Prince",
+    "url": "https://rafaelprince.com"
+  },
+  "homepage": "https://github.com/Anotado-AI/rafael-prince-methods/blob/main/README.md",
+  "repository": "https://github.com/Anotado-AI/rafael-prince-methods",
+  "license": "SUL-1.0"
+}

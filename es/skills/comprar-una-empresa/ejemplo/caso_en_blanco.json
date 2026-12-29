@@ -1,0 +1,236 @@
+{
+ "id": "tuya",
+ "moneda": "pesos",
+ "nombre": "",
+ "busca": "",
+ "mes_compra": "",
+ "tasa": 12,
+ "crece": 3,
+ "mide": "",
+ "llega": "",
+ "opciones": [],
+ "ebitda": "",
+ "sola": "",
+ "cuenta": {
+  "inversion": "",
+  "capital": "",
+  "avance": ""
+ },
+ "razones": [],
+ "integrar": "",
+ "quedas": "",
+ "embudo": {
+  "que": "",
+  "total": "",
+  "fin": ""
+ },
+ "filtros": [],
+ "criterios": [
+  {
+   "nombre": "Cumple la tesis",
+   "peso": 40
+  },
+  {
+   "nombre": "Precio",
+   "peso": 20
+  },
+  {
+   "nombre": "Se vende hoy",
+   "peso": 20
+  },
+  {
+   "nombre": "Personal",
+   "peso": 20
+  }
+ ],
+ "candidatas": [],
+ "ventana": {
+  "que": "",
+  "x": "",
+  "ini": "",
+  "fin": "",
+  "banda": []
+ },
+ "personas": [],
+ "proceso": {
+  "como": "directo",
+  "etapas": []
+ },
+ "forma": "acciones",
+ "piezas": [
+  {
+   "nombre": "Contratos de clientes",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Empleados",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "firma"
+  },
+  {
+   "nombre": "Deudas y demandas",
+   "acciones": 1,
+   "activos": 0,
+   "tipo": "mal"
+  },
+  {
+   "nombre": "Impuestos atrasados",
+   "acciones": 1,
+   "activos": 1,
+   "tipo": "mal"
+  }
+ ],
+ "carta": {
+  "precio": "",
+  "nota": "por comprobar",
+  "renglones": [
+   {
+    "nombre": "Qué compra",
+    "dice": "Todas las acciones",
+    "obliga": 0
+   },
+   {
+    "nombre": "Exclusividad",
+    "dice": "Por acordar",
+    "obliga": 1
+   },
+   {
+    "nombre": "Confidencialidad",
+    "dice": "Sigue vigente",
+    "obliga": 1
+   },
+   {
+    "nombre": "Gastos",
+    "dice": "Cada quien los suyos",
+    "obliga": 1
+   },
+   {
+    "nombre": "Ley y tribunales",
+    "dice": "Por acordar",
+    "obliga": 1
+   }
+  ]
+ },
+ "hallazgos": [
+  {
+   "area": "Finanzas",
+   "que": "",
+   "destino": "nada",
+   "haces": ""
+  },
+  {
+   "area": "Fiscal",
+   "que": "",
+   "destino": "nada",
+   "haces": ""
+  },
+  {
+   "area": "Legal",
+   "que": "",
+   "destino": "nada",
+   "haces": ""
+  },
+  {
+   "area": "Personal",
+   "que": "",
+   "destino": "nada",
+   "haces": ""
+  },
+  {
+   "area": "Operación",
+   "que": "",
+   "destino": "nada",
+   "haces": ""
+  }
+ ],
+ "pagos": [
+  {
+   "nombre": "garantía",
+   "corto": "Garantía",
+   "mes": 18,
+   "oferta": 10,
+   "final": 10,
+   "tipo": "garantia"
+  }
+ ],
+ "precio": "",
+ "deuda": "",
+ "caja": "",
+ "faltante": "",
+ "contratos": [
+  {
+   "nombre": "Compraventa",
+   "con": "Quien vende",
+   "asegura": "Qué compras y qué declara",
+   "vendedor": 1
+  },
+  {
+   "nombre": "Garantía (escrow)",
+   "con": "Quien vende y un banco",
+   "asegura": "El dinero que se retiene",
+   "vendedor": 1
+  },
+  {
+   "nombre": "No competencia",
+   "con": "Quien vende",
+   "asegura": "Que no abra otro negocio igual",
+   "vendedor": 1
+  }
+ ],
+ "clausulas": [
+  {
+   "nombre": "Tope de lo que te regresa",
+   "clave": "tope",
+   "unidad": "%"
+  },
+  {
+   "nombre": "Tiempo para reclamar",
+   "clave": "plazo",
+   "unidad": "meses"
+  },
+  {
+   "nombre": "Deducible",
+   "clave": "desde",
+   "unidad": "%"
+  },
+  {
+   "nombre": "Dinero en garantía",
+   "clave": "garantia",
+   "unidad": "%"
+  },
+  {
+   "nombre": "No competencia",
+   "clave": "competencia",
+   "unidad": "anos"
+  }
+ ],
+ "reclamo": "",
+ "rondas": {
+  "tipo": "directo",
+  "tu": [],
+  "otro": []
+ },
+ "condiciones": [
+  {
+   "nombre": "Tu crédito",
+   "que": "El banco deposita",
+   "listo": 0
+  }
+ ],
+ "entregas": [
+  {
+   "nombre": "Acciones",
+   "que": "Endosadas y registradas"
+  },
+  {
+   "nombre": "Mando",
+   "que": "Consejo, poderes y claves nuevas"
+  }
+ ],
+ "notas": {},
+ "supuestos": [],
+ "pendientes": []
+}

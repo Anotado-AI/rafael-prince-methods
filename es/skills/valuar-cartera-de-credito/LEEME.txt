@@ -1,0 +1,18 @@
+CARTERAS DE CRÉDITO
+Guía para IA de Rafael Prince. No necesitas saber programar.
+
+QUÉ RESUELVE
+Cómo calcular cuánto pagar por una cartera de crédito con matrices de transición, cadenas de Markov, procesos estocásticos, valor presente y cotejo contra el banco.
+
+CÓMO USARLA
+1. Crea una carpeta nueva y pon ahí este .zip con los documentos de tu caso.
+2. Abre esa carpeta con una IA de escritorio: Claude, ChatGPT (en su sección Codex) o Antigravity, de Google.
+3. Copia y pega este mensaje:
+
+Quiero usar la guía «Carteras de crédito» de Rafael Prince. Usa la que ya esté en esta carpeta (valuar-cartera-de-credito.zip o la carpeta valuar-cartera-de-credito). Si no está, descarga https://github.com/Anotado-AI/rafael-prince-methods/releases/download/v1.0.0/valuar-cartera-de-credito.zip en esta carpeta. No hace falta usar git; si necesitas permiso para usar internet, pídemelo. Antes de empezar, lee SKILL.md completo, explícame en palabras sencillas qué vas a hacer y pregúntame lo que necesites.
+
+Tu IA leerá los archivos de esa carpeta. Borra antes nombres y datos que no hagan falta.
+
+SI NO USAS IA
+Descarga la app y ábrela con doble clic. Funciona en tu navegador sin enviar datos a internet:
+https://github.com/Anotado-AI/rafael-prince-methods/releases/latest/download/app-valuar-una-cartera.html

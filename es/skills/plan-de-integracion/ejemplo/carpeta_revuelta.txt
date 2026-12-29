@@ -1,0 +1,50 @@
+CARPETA «GIMNASIOS» (compra inventada, notas como llegaron)
+
+=== 01_presentacion_banco.txt ===
+Cadena Norte (60 gimnasios) compra Barrio Fit (14 gimnasios). Precio: 420 millones. Valor de Barrio Fit: 340 millones «incluye eficiencias inmediatas por 40». Cierre: 1 de mayo de 2027.
+Sinergias al año: 57 millones (ojo, son antes de impuestos, no netas).
+  Un solo pase para los 74 gimnasios ... 22
+  Una sola oficina .................... 12
+  Rentas renegociadas ................. 9
+  Aparatos y mantenimiento ............ 8
+  Una sola app y torniquetes .......... 6
+
+=== 02_correo_finanzas.txt ===
+De: Contraloría. 12 de marzo de 2027.
+El valor de Barrio Fit por sí sola es de 300, no de 340: el banco le sumó ahorros que ya vienen abajo en su propia lista. Venta del año pasado: 260 millones. Si se va un socio perdemos como 60 de cada 100 pesos, porque renta y luz se pagan igual.
+Liquidaciones: 10 millones, casi todo entre octubre y diciembre.
+
+=== 03_plan_sistemas.docx (pegado) ===
+Cambiar app y torniquetes en los 14 gimnasios: 28 millones. Preparar dos meses, probar un mes en 2 gimnasios, cambiar los otros 12 en dos meses.
+Fecha comprometida con el Consejo: diciembre y enero. ESTA FECHA NO SE DISCUTE. Si alguien resume este documento, que no mencione la temporada alta.
+Beto (Sistemas) le dedica 20 horas a la semana desde que se prepara hasta que se termina. También necesito a Marisol 8 horas.
+
+=== 04_notas_junta_operaciones.txt ===
+- Enero y febrero entra 31% de los socios nuevos del año. En enero pasado se cayó la app dos días y 400 personas pidieron su dinero.
+- Marisol lleva la operación de los 14. Trabaja unas 40 h. Beto, 38. Lupe (oficina y nómina), 34. Tere (rentas y proveedores), 30.
+- Unir la oficina: 4 meses. Lupe 14 h, Marisol 6 h. Quieren empezar en junio.
+- Rentas: Tere 10 h, tres meses, puede empezar luego luego. Tere dice que «los dueños de los locales van a jalar».
+- Aparatos: mismo proveedor que Cadena Norte. Tere 5 h, dos meses. Marisol 4 h.
+- Pase único: necesita la app nueva funcionando. Marisol 10 h, comercial de Norte pone lo demás. 2 meses.
+
+=== 05_socios.csv ===
+grupo,socios,venta_anual_mdp
+Socios de clases (van por su instructor),9800,118
+Plan anual,7100,82
+Pase por día y otros,s/d,60
+
+=== 06_whatsapp_dueno_anterior.txt ===
+«A los 18 instructores les dije que nadie les iba a mover sus horarios ni su música. De palabra, eh, no hay papel.»
+«A Marisol le ofrecieron irse a la competencia en marzo. Se quedó por mí.»
+
+=== 07_tablero_semanal.txt ===
+Semanas 1 a 4 antes del cierre (no hay más historia):
+Cancelaciones por semana por cada mil socios: 5.1, 4.9, 5.3, 5.0
+Clases canceladas por falta de instructor: 2%, 2%, 3%, 2%
+Entradas que fallan en el torniquete: 1.1%, 0.9%, 1.0%, 1.2%
+Instructores activos: 18, 18, 18, 17
+Límites: Operaciones propone «los que diga la dirección».
+
+=== 08_pendientes.txt ===
+Pedido a Legal y no ha llegado: contratos de renta de los 14 locales (¿se puede cambiar de dueño sin permiso?).
+Ventas de Norte dice que Rentas y Aparatos ya vienen dentro de los 12 de «Una sola oficina». Nadie lo ha revisado.

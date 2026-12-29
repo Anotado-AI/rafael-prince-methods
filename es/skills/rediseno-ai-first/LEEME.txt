@@ -1,0 +1,14 @@
+ORGANIZACIONES AI FIRST
+Guía para IA de Rafael Prince. No necesitas saber programar.
+
+QUÉ RESUELVE
+Cómo organizar tu empresa por resultados: una persona responde por cada resultado y los agentes de IA hacen el trabajo. Incluye siete preguntas y una guía para IA.
+
+CÓMO USARLA
+1. Crea una carpeta nueva y pon ahí este .zip con los documentos de tu caso.
+2. Abre esa carpeta con una IA de escritorio: Claude, ChatGPT (en su sección Codex) o Antigravity, de Google.
+3. Copia y pega este mensaje:
+
+Quiero usar la guía «Organizaciones AI first» de Rafael Prince. Usa la que ya esté en esta carpeta (rediseno-ai-first.zip o la carpeta rediseno-ai-first). Si no está, descarga https://github.com/Anotado-AI/rafael-prince-methods/releases/download/v1.0.0/rediseno-ai-first.zip en esta carpeta. No hace falta usar git; si necesitas permiso para usar internet, pídemelo. Antes de empezar, lee SKILL.md completo, explícame en palabras sencillas qué vas a hacer y pregúntame lo que necesites.
+
+Tu IA leerá los archivos de esa carpeta. Borra antes nombres y datos que no hagan falta.

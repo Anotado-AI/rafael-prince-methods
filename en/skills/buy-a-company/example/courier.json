@@ -1,0 +1,723 @@
+{
+ "id": "paqueteria",
+ "name": "Courier",
+ "target": "The software that calculates the routes",
+ "seller": "The founders and a fund",
+ "unit": "",
+ "units": "",
+ "drawing": "paqueteria",
+ "how_many": 1,
+ "per_year": 12,
+ "purchase_month": 28,
+ "rate": 12,
+ "growth": 2,
+ "tax": 30,
+ "measure": "Delivery savings, million pesos a year",
+ "today": 0,
+ "reaches": 34,
+ "series": [
+  0,
+  0,
+  0,
+  22,
+  31,
+  34,
+  34,
+  34,
+  34,
+  34,
+  34
+ ],
+ "paths": [
+  {
+   "name": "Build",
+   "takes": 6,
+   "cost": 125,
+   "every_year": 0,
+   "reaches": 26,
+   "leaves": 12.6,
+   "money": [
+    0,
+    -17.5,
+    -24.5,
+    -24.5,
+    -21,
+    1.4,
+    7,
+    10.5,
+    11.9,
+    12.6,
+    12.6
+   ],
+   "value": "",
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    18,
+    23,
+    25,
+    26,
+    26
+   ]
+  },
+  {
+   "name": "Rent",
+   "takes": 1,
+   "cost": 7,
+   "every_year": 1,
+   "reaches": 8,
+   "leaves": 0.7,
+   "money": [
+    0,
+    3.5,
+    6.3,
+    6.3,
+    5.6,
+    4.2,
+    2.8,
+    1.4,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "value": "",
+   "series": [
+    0,
+    12,
+    16,
+    16,
+    15,
+    13,
+    11,
+    9,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "ebitda": 20,
+ "stand_alone": 150,
+ "stand_alone_note": "With the customers it has",
+ "reasons": [
+  {
+   "name": "Less fuel",
+   "yearly": 15.6,
+   "worth": 85,
+   "owner": "Fleet manager",
+   "note": "12% less in 900 vans"
+  },
+  {
+   "name": "Fewer hours",
+   "yearly": 18.1,
+   "worth": 100,
+   "owner": "Head of delivery",
+   "note": "6% fewer delivery hours"
+  }
+ ],
+ "integration": 35,
+ "integration_note": "Bonuses so the team stays",
+ "minimum_gain": 40,
+ "loan": {
+  "own": 140,
+  "acquired": 20,
+  "owed": 248,
+  "times": 2.5
+ },
+ "debt_note": "",
+ "funnel": {
+  "what": "software vendors",
+  "total": 70,
+  "end": "purchase",
+  "of": "The 4 finalists",
+  "no": "Failed",
+  "yes": "Stays"
+ },
+ "filters": [
+  {
+   "why": "only track, don’t calculate routes",
+   "leave": 44,
+   "call_list": 0
+  },
+  {
+   "why": "don’t own their code",
+   "leave": 15,
+   "call_list": 0
+  },
+  {
+   "why": "your competitors already use them",
+   "leave": 7,
+   "call_list": 0
+  },
+  {
+   "why": "failed with your data",
+   "leave": 3,
+   "call_list": 0
+  }
+ ],
+ "criteria": [
+  {
+   "name": "Pilot savings",
+   "weight": 35
+  },
+  {
+   "name": "Owns its code",
+   "weight": 25
+  },
+  {
+   "name": "Team stays",
+   "weight": 20
+  },
+  {
+   "name": "Price",
+   "weight": 10
+  },
+  {
+   "name": "For sale today",
+   "weight": 10
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Monterrey",
+   "notes": [
+    5,
+    5,
+    3,
+    4,
+    4
+   ],
+   "stays": 1,
+   "years": 4.7
+  },
+  {
+   "name": "Guadalajara",
+   "notes": [
+    2,
+    5,
+    4,
+    4,
+    3
+   ],
+   "stays": 0,
+   "years": 3.2
+  },
+  {
+   "name": "Querétaro",
+   "notes": [
+    2,
+    4,
+    4,
+    5,
+    4
+   ],
+   "stays": 0,
+   "years": 2.1
+  },
+  {
+   "name": "Mérida",
+   "notes": [
+    1,
+    4,
+    5,
+    4,
+    3
+   ],
+   "stays": 0,
+   "years": 8.4
+  }
+ ],
+ "window": {
+  "what": "Years each company has been with its fund",
+  "axis": "Years since the first investment",
+  "from": 2,
+  "end": 5,
+  "band": [
+   "Reach out here",
+   "by year 5, half have been sold"
+  ],
+  "note": "",
+  "groups": []
+ },
+ "people": [
+  {
+   "name": "Shared customer",
+   "role": "introduces",
+   "today": 3,
+   "at_offer": 3,
+   "how": "You already know them"
+  },
+  {
+   "name": "Head of delivery",
+   "role": "influences",
+   "today": 2,
+   "at_offer": 3,
+   "how": "You reach out"
+  },
+  {
+   "name": "Founder and CEO",
+   "role": "influences",
+   "today": 2,
+   "at_offer": 3,
+   "how": "The customer introduces you"
+  },
+  {
+   "name": "The key developer",
+   "role": "veto",
+   "today": 0,
+   "at_offer": 2,
+   "how": "The founder introduces you"
+  },
+  {
+   "name": "Fund partner",
+   "role": "signs",
+   "today": 0,
+   "at_offer": 2,
+   "how": "The founder connects you"
+  }
+ ],
+ "process": {
+  "how": "direct",
+  "what": "Month each stage starts",
+  "note": "Direct deal, with a paid pilot",
+  "stages": [
+   {
+    "figure": "Month 0",
+    "docs": "Demo, NDA, and paid pilot",
+    "you_know": "How much it saves in one city",
+    "binds": "To pay for the pilot",
+    "object": "prueba",
+    "level": 2
+   },
+   {
+    "figure": "Month 16",
+    "docs": "Letter of intent (LOI)",
+    "you_know": "How much the fund asks",
+    "binds": "To pay your own costs, and they talk only to you",
+    "object": "carta",
+    "level": 2
+   },
+   {
+    "figure": "Month 17",
+    "docs": "Data room",
+    "you_know": "Who owns the code",
+    "binds": "To pay for due diligence",
+    "object": "archivo",
+    "level": 3
+   },
+   {
+    "figure": "Month 22",
+    "docs": "Price adjustment and contract",
+    "you_know": "Who on the team stays",
+    "binds": "To buy, if the conditions are met",
+    "object": "contrato",
+    "level": 4
+   }
+  ]
+ },
+ "deal_form": "stock",
+ "no_stock": 0,
+ "pieces": [
+  {
+   "name": "Customer contracts",
+   "stock": 1,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Code and team",
+   "stock": 1,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Debts and lawsuits",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  },
+  {
+   "name": "Unpaid taxes",
+   "stock": 1,
+   "assets": 0,
+   "type": "bad"
+  }
+ ],
+ "tax_shield": {
+  "base": "",
+  "years": 15,
+  "tax": 30
+ },
+ "letter": {
+  "price": 180,
+  "note": "to be confirmed",
+  "what": "Letter of intent (LOI)",
+  "lines": [
+   {
+    "name": "What it buys",
+    "says": "All the stock",
+    "binds": 0
+   },
+   {
+    "name": "Exclusivity",
+    "says": "60 days, extendable",
+    "binds": 1
+   },
+   {
+    "name": "Confidentiality",
+    "says": "Still in force",
+    "binds": 1
+   },
+   {
+    "name": "Costs",
+    "says": "Each side pays its own",
+    "binds": 1
+   },
+   {
+    "name": "Law and courts",
+    "says": "Mexico",
+    "binds": 1
+   }
+  ]
+ },
+ "findings": [
+  {
+   "area": "Finance",
+   "what": "The $20 EBITDA is real",
+   "goes_to": "nothing",
+   "action": "The price stays the same",
+   "amount": "",
+   "owner": ""
+  },
+  {
+   "area": "Tax",
+   "what": "$2 million in VAT is in dispute",
+   "goes_to": "escrow",
+   "action": "If lost, the seller pays",
+   "amount": 2,
+   "owner": "Tax advisor"
+  },
+  {
+   "area": "Legal",
+   "what": "Two customers must accept the new owner",
+   "goes_to": "condition",
+   "action": "They sign before closing",
+   "amount": "",
+   "owner": "Lawyers"
+  },
+  {
+   "area": "Team",
+   "what": "Two developers may leave",
+   "goes_to": "escrow",
+   "action": "Pay $25 per $100 if the software performs",
+   "amount": 57.5,
+   "owner": "Head of delivery"
+  },
+  {
+   "area": "Code",
+   "what": "Two developers haven’t assigned it",
+   "goes_to": "condition",
+   "action": "They assign it before closing",
+   "amount": "",
+   "owner": "Lawyers"
+  }
+ ],
+ "payments": [
+  {
+   "name": "escrow",
+   "short": "Escrow",
+   "month": 18,
+   "at_offer": 10,
+   "final": 10,
+   "type": "escrow"
+  },
+  {
+   "name": "if the software performs",
+   "short": "If it performs",
+   "month": 24,
+   "at_offer": 10,
+   "final": 25,
+   "type": "contingent"
+  }
+ ],
+ "price": 230,
+ "debt": 18,
+ "cash": 6,
+ "shortfall": 3,
+ "contracts": [
+  {
+   "name": "Purchase (SPA)",
+   "with": "The fund and the founders",
+   "covers": "The company and seller representations",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Code assignment",
+   "with": "The two developers",
+   "covers": "Rights to the earlier code",
+   "drawing": "contrato",
+   "seller_side": 0,
+   "done": 0
+  },
+  {
+   "name": "Customer consent",
+   "with": "Two customers",
+   "covers": "That they stay with the new owner",
+   "drawing": "carta",
+   "seller_side": 0,
+   "done": 0
+  },
+  {
+   "name": "Escrow",
+   "with": "The sellers and a bank",
+   "covers": "$23 for 18 months",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Jobs and bonuses",
+   "with": "The founder and three developers",
+   "covers": "Incentives for the team to stay",
+   "drawing": "contrato",
+   "seller_side": 0,
+   "done": 1
+  },
+  {
+   "name": "Non-compete",
+   "with": "The founders",
+   "covers": "Two years without competing in Mexico",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 1
+  }
+ ],
+ "clauses": [
+  {
+   "name": "Cap on what you can claim",
+   "key": "cap",
+   "measure_unit": "%",
+   "seller_side": 5,
+   "you": 20,
+   "agreed": 10
+  },
+  {
+   "name": "Time to claim",
+   "key": "period",
+   "measure_unit": "months",
+   "seller_side": 12,
+   "you": 24,
+   "agreed": 18
+  },
+  {
+   "name": "Deductible",
+   "key": "deductible",
+   "measure_unit": "%",
+   "seller_side": 1,
+   "you": 0.25,
+   "agreed": 0.5
+  },
+  {
+   "name": "Money in escrow",
+   "key": "escrow",
+   "measure_unit": "%",
+   "seller_side": 5,
+   "you": 15,
+   "agreed": 10
+  },
+  {
+   "name": "Non-compete",
+   "key": "non_compete",
+   "measure_unit": "years",
+   "seller_side": 0,
+   "you": 3,
+   "agreed": 2
+  }
+ ],
+ "claim": 4,
+ "rounds": {
+  "type": "direct",
+  "you": [
+   180,
+   205,
+   220,
+   230
+  ],
+  "other": [
+   315,
+   280,
+   250,
+   230
+  ]
+ },
+ "conditions": [
+  {
+   "name": "Code",
+   "what": "The two developers assign it",
+   "done": 0
+  },
+  {
+   "name": "Customers",
+   "what": "Two accept the new owner",
+   "done": 0
+  },
+  {
+   "name": "Antitrust",
+   "what": "Confirmed: no clearance needed",
+   "done": 1
+  },
+  {
+   "name": "Your loan",
+   "what": "The bank wires the funds",
+   "done": 1
+  }
+ ],
+ "handover": [
+  {
+   "name": "Stock",
+   "what": "Endorsed, delivered, and recorded"
+  },
+  {
+   "name": "Taxes",
+   "what": "Tax withheld from the founders"
+  },
+  {
+   "name": "Control",
+   "what": "New board, powers, and passwords"
+  }
+ ],
+ "notes": {
+  "thesis": [
+   [
+    "Buys",
+    "Routing software, with its team"
+   ],
+   [
+    "Skips",
+    "Software that only tracks trucks"
+   ],
+   [
+    "Run by",
+    "The founder, for three years"
+   ]
+  ],
+  "window": [
+   [
+    "Signal",
+    "The fund is raising its next fund"
+   ],
+   [
+    "Reach out",
+    "As a customer, from year 2"
+   ],
+   [
+    "Goes cold",
+    "When a new fund comes in"
+   ]
+  ],
+  "map": [
+   [
+    "Month 1",
+    "Your customer introduces you to the founder"
+   ],
+   [
+    "Month 3",
+    "You pay for a one-city pilot"
+   ],
+   [
+    "Month 9",
+    "Lunch with the key developer"
+   ]
+  ],
+  "plan_b": [
+   [
+    "Theirs",
+    "Keep customers or bring in another fund"
+   ],
+   [
+    "To improve it",
+    "Get a rental quote from another vendor"
+   ]
+  ],
+  "structure": [
+   [
+    "Chooses",
+    "Stock: the contracts stay in place"
+   ],
+   [
+    "New equity",
+    "The fund wants out and wouldn’t get paid"
+   ],
+   [
+    "Watch out",
+    "The company must own the code"
+   ]
+  ],
+  "payment": [
+   [
+    "EBITDA",
+    "$20 reported and $20 real: price holds"
+   ],
+   [
+    "At closing",
+    "Customer prepayments are deducted"
+   ],
+   [
+    "Escrow",
+    "10% for 18 months, for claims on the code"
+   ],
+   [
+    "Called off if",
+    "The company doesn’t own the code"
+   ]
+  ],
+  "check": [
+   [
+    "Working capital",
+    "Less inventory and receivables than normal"
+   ],
+   [
+    "Taxes",
+    "Each owner pays their own"
+   ]
+  ]
+ },
+ "scale": {
+  "rutas": [
+   0,
+   40,
+   20
+  ],
+  "window": [
+   0,
+   10,
+   2
+  ],
+  "marcas": [
+   0,
+   2,
+   5,
+   8,
+   10
+  ],
+  "plan_b": [
+   100,
+   340,
+   60
+  ],
+  "tope": [
+   150,
+   330,
+   50
+  ]
+ },
+ "review_text": {},
+ "assumptions": [],
+ "requests": []
+}

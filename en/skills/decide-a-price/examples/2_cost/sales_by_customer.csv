@@ -1,0 +1,302 @@
+﻿Month,Customer,Industry,Pallets
+2024-06,Refrescos La Sierra,Beverages,1335
+2024-06,Agua Manantial,Beverages,1726
+2024-06,Jugos del Valle Alto,Beverages,1129
+2024-06,Aguas de la Costa,Beverages,804
+2024-06,Limpio Hogar,Cleaning,1509
+2024-06,Cloros del Norte,Cleaning,805
+2024-06,Pinos y Aromas,Cleaning,564
+2024-06,Cremas Alba,Cosmetics,694
+2024-06,Cabello y Piel,Cosmetics,514
+2024-06,Perfumes Rubí,Cosmetics,337
+2024-07,Refrescos La Sierra,Beverages,1291
+2024-07,Agua Manantial,Beverages,1676
+2024-07,Jugos del Valle Alto,Beverages,1126
+2024-07,Aguas de la Costa,Beverages,791
+2024-07,Limpio Hogar,Cleaning,1472
+2024-07,Cloros del Norte,Cleaning,820
+2024-07,Pinos y Aromas,Cleaning,547
+2024-07,Cremas Alba,Cosmetics,673
+2024-07,Cabello y Piel,Cosmetics,507
+2024-07,Perfumes Rubí,Cosmetics,332
+2024-08,Refrescos La Sierra,Beverages,1239
+2024-08,Agua Manantial,Beverages,1647
+2024-08,Jugos del Valle Alto,Beverages,1065
+2024-08,Aguas de la Costa,Beverages,720
+2024-08,Limpio Hogar,Cleaning,1400
+2024-08,Cloros del Norte,Cleaning,745
+2024-08,Pinos y Aromas,Cleaning,502
+2024-08,Cremas Alba,Cosmetics,651
+2024-08,Cabello y Piel,Cosmetics,475
+2024-08,Perfumes Rubí,Cosmetics,321
+2024-09,Refrescos La Sierra,Beverages,1160
+2024-09,Agua Manantial,Beverages,1502
+2024-09,Jugos del Valle Alto,Beverages,1037
+2024-09,Aguas de la Costa,Beverages,689
+2024-09,Limpio Hogar,Cleaning,1279
+2024-09,Cloros del Norte,Cleaning,697
+2024-09,Pinos y Aromas,Cleaning,491
+2024-09,Pinos y Aromas,Cleaning,491
+2024-09,Cremas Alba,Cosmetics,611
+2024-09,Cabello y Piel,Cosmetics,463
+2024-09,Perfumes Rubí,Cosmetics,292
+2024-10,Refrescos La Sierra,Beverages,1066
+2024-10,Agua Manantial,Beverages,1393
+2024-10,Jugos del Valle Alto,Beverages,914
+2024-10,Aguas de la Costa,Beverages,643
+2024-10,Limpio Hogar,Cleaning,1220
+2024-10,Cloros del Norte,Cleaning,660
+2024-10,Pinos y Aromas,Cleaning,447
+2024-10,Cremas Alba,Cosmetics,573
+2024-10,Cabello y Piel,Cosmetics,430
+2024-10,Perfumes Rubí,Cosmetics,281
+2024-11,Refrescos La Sierra,Beverages,1023
+2024-11,Agua Manantial,Beverages,1350
+2024-11,Jugos del Valle Alto,Beverages,863
+2024-11,Aguas de la Costa,Beverages,617
+2024-11,Limpio Hogar,Cleaning,1157
+2024-11,Cloros del Norte,Cleaning,615
+2024-11,Pinos y Aromas,Cleaning,417
+2024-11,Cremas Alba,Cosmetics,549
+2024-11,Cabello y Piel,Cosmetics,391
+2024-11,Perfumes Rubí,Cosmetics,260
+2024-12,Refrescos La Sierra,Beverages,986
+2024-12,Agua Manantial,Beverages,1324
+2024-12,Jugos del Valle Alto,Beverages,851
+2024-12,Aguas de la Costa,Beverages,616
+2024-12,Limpio Hogar,Cleaning,1127
+2024-12,Cloros del Norte,Cleaning,599
+2024-12,Pinos y Aromas,Cleaning,418
+2024-12,Cremas Alba,Cosmetics,536
+2024-12,Cabello y Piel,Cosmetics,388
+2024-12,Perfumes Rubí,Cosmetics,251
+2025-01,Refrescos La Sierra,Beverages,1030
+2025-01,Agua Manantial,Beverages,1342
+2025-01,Jugos del Valle Alto,Beverages,887
+2025-01,Aguas de la Costa,Beverages,627
+2025-01,Limpio Hogar,Cleaning,1176
+2025-01,Cloros del Norte,Cleaning,620
+2025-01,Pinos y Aromas,Cleaning,438
+2025-01,Cremas Alba,Cosmetics,528
+2025-01,Cabello y Piel,Cosmetics,394
+2025-01,Perfumes Rubí,Cosmetics,250
+2025-02,Refrescos La Sierra,Beverages,1106
+2025-02,Agua Manantial,Beverages,1398
+2025-02,Jugos del Valle Alto,Beverages,961
+2025-02,Aguas de la Costa,Beverages,646
+2025-02,Limpio Hogar,Cleaning,1160
+2025-02,Cloros del Norte,Cleaning,668
+2025-02,Pinos y Aromas,Cleaning,434
+2025-02,Cremas Alba,Cosmetics,562
+2025-02,Cabello y Piel,Cosmetics,417
+2025-02,Perfumes Rubí,Cosmetics,283
+2025-03,Refrescos La Sierra,Beverages,1158
+2025-03,Agua Manantial,Beverages,1506
+2025-03,Jugos del Valle Alto,Beverages,962
+2025-03,Aguas de la Costa,Beverages,724
+2025-03,Limpio Hogar,Cleaning,1298
+2025-03,Cloros del Norte,Cleaning,702
+2025-03,Pinos y Aromas,Cleaning,486
+2025-03,Cremas Alba,Cosmetics,622
+2025-03,Cabello y Piel,Cosmetics,452
+2025-03,Perfumes Rubí,Cosmetics,294
+2025-04,Refrescos La Sierra,Beverages,1249
+2025-04,Agua Manantial,Beverages,1619
+2025-04,Jugos del Valle Alto,Beverages,1092
+2025-04,Aguas de la Costa,Beverages,747
+2025-04,Limpio Hogar,Cleaning,1394
+2025-04,Cloros del Norte,Cleaning,754
+2025-04,Pinos y Aromas,Cleaning,519
+2025-04,Cremas Alba,Cosmetics,666
+2025-04,Cabello y Piel,Cosmetics,479
+2025-04,Perfumes Rubí,Cosmetics,318
+2025-05,Refrescos La Sierra,Beverages,1341
+2025-05,Agua Manantial,Beverages,1692
+2025-05,Jugos del Valle Alto,Beverages,1122
+2025-05,Aguas de la Costa,Beverages,839
+2025-05,Limpio Hogar,Cleaning,1483
+2025-05,Cloros del Norte,Cleaning,798
+2025-05,Pinos y Aromas,Cleaning,540
+2025-05,Cremas Alba,Cosmetics,681
+2025-05,Cabello y Piel,Cosmetics,516
+2025-05,Perfumes Rubí,Cosmetics,336
+2025-06,Refrescos La Sierra,Beverages,1335
+2025-06,Agua Manantial,Beverages,1745
+2025-06,Jugos del Valle Alto,Beverages,1163
+2025-06,Aguas de la Costa,Beverages,802
+2025-06,Limpio Hogar,Cleaning,1483
+2025-06,Cloros del Norte,Cleaning,831
+2025-06,Pinos y Aromas,Cleaning,553
+2025-06,Cremas Alba,Cosmetics,692
+2025-06,Cabello y Piel,Cosmetics,521
+2025-06,Perfumes Rubí,Cosmetics,343
+2025-07,Refrescos La Sierra,Beverages,1313
+2025-07,Agua Manantial,Beverages,1705
+2025-07,Jugos del Valle Alto,Beverages,1127
+2025-07,Aguas de la Costa,Beverages,816
+2025-07,Limpio Hogar,Cleaning,1464
+2025-07,Cloros del Norte,Cleaning,789
+2025-07,Pinos y Aromas,Cleaning,551
+2025-07,Cremas Alba,Cosmetics,687
+2025-07,Cabello y Piel,Cosmetics,515
+2025-07,Perfumes Rubí,Cosmetics,336
+2025-08,Refrescos La Sierra,Beverages,1282
+2025-08,Agua Manantial,Beverages,1578
+2025-08,Jugos del Valle Alto,Beverages,1079
+2025-08,Aguas de la Costa,Beverages,725
+2025-08,Limpio Hogar,Cleaning,1379
+2025-08,Cloros del Norte,Cleaning,749
+2025-08,Pinos y Aromas,Cleaning,519
+2025-08,Cremas Alba,Cosmetics,690
+2025-08,Cabello y Piel,Cosmetics,499
+2025-08,Perfumes Rubí,Cosmetics,312
+2025-09,Refrescos La Sierra,Beverages,1152
+2025-09,Agua Manantial,Beverages,1430
+2025-09,Jugos del Valle Alto,Beverages,817
+2025-09,Aguas de la Costa,Beverages,681
+2025-09,Limpio Hogar,Cleaning,1116
+2025-09,Cloros del Norte,Cleaning,308
+2025-09,Pinos y Aromas,Cleaning,425
+2025-09,Cremas Alba,Cosmetics,574
+2025-09,Cabello y Piel,Cosmetics,358
+2025-09,Perfumes Rubí,Cosmetics,282
+2025-10,Refrescos La Sierra,Beverages,1096
+2025-10,Agua Manantial,Beverages,1295
+2025-10,Jugos del Valle Alto,Beverages,791
+2025-10,Aguas de la Costa,Beverages,645
+2025-10,Limpio Hogar,Cleaning,1025
+2025-10,Cloros del Norte,Cleaning,291
+2025-10,Pinos y Aromas,Cleaning,405
+2025-10,Cremas Alba,Cosmetics,544
+2025-10,Cabello y Piel,Cosmetics,345
+2025-10,Perfumes Rubí,Cosmetics,250
+2025-11,Refrescos La Sierra,Beverages,1040
+2025-11,Agua Manantial,Beverages,1231
+2025-11,Jugos del Valle Alto,Beverages,700
+2025-11,Aguas de la Costa,Beverages,603
+2025-11,Limpio Hogar,Cleaning,970
+2025-11,Cloros del Norte,Cleaning,264
+2025-11,Pinos y Aromas,Cleaning,380
+2025-11,Cremas Alba,Cosmetics,518
+2025-11,Cabello y Piel,Cosmetics,317
+2025-11,Perfumes Rubí,Cosmetics,237
+2025-12,Refrescos La Sierra,Beverages,1013
+2025-12,Agua Manantial,Beverages,1191
+2025-12,Jugos del Valle Alto,Beverages,706
+2025-12,Aguas de la Costa,Beverages,582
+2025-12,Limpio Hogar,Cleaning,968
+2025-12,Cloros del Norte,Cleaning,266
+2025-12,Pinos y Aromas,Cleaning,375
+2025-12,Cremas Alba,Cosmetics,502
+2025-12,Cabello y Piel,Cosmetics,307
+2025-12,Perfumes Rubí,Cosmetics,229
+2026-01,Refrescos La Sierra,Beverages,1056
+2026-01,Agua Manantial,Beverages,1199
+2026-01,Jugos del Valle Alto,Beverages,695
+2026-01,Aguas de la Costa,Beverages,618
+2026-01,Limpio Hogar,Cleaning,976
+2026-01,Cloros del Norte,Cleaning,277
+2026-01,Pinos y Aromas,Cleaning,372
+2026-01,Cremas Alba,Cosmetics,511
+2026-01,Cabello y Piel,Cosmetics,322
+2026-01,Perfumes Rubí,Cosmetics,232
+2026-02,Refrescos La Sierra,Beverages,1101
+2026-02,Agua Manantial,Beverages,1316
+2026-02,Jugos del Valle Alto,Beverages,755
+2026-02,Aguas de la Costa,Beverages,635
+2026-02,Limpio Hogar,Cleaning,1067
+2026-02,Cloros del Norte,Cleaning,294
+2026-02,Pinos y Aromas,Cleaning,403
+2026-02,Cremas Alba,Cosmetics,544
+2026-02,Cabello y Piel,Cosmetics,328
+2026-02,Perfumes Rubí,Cosmetics,250
+2026-03,Refrescos La Sierra,Beverages,1175
+2026-03,Agua Manantial,Beverages,1372
+2026-03,Jugos del Valle Alto,Beverages,812
+2026-03,Aguas de la Costa,Beverages,716
+2026-03,Limpio Hogar,Cleaning,1115
+2026-03,Cloros del Norte,Cleaning,314
+2026-03,Pinos y Aromas,Cleaning,441
+2026-03,Cremas Alba,Cosmetics,600
+2026-03,Cabello y Piel,Cosmetics,366
+2026-03,Perfumes Rubí,Cosmetics,266
+2026-04,Refrescos La Sierra,Beverages,1207
+2026-04,Agua Manantial,Beverages,1516
+2026-04,Jugos del Valle Alto,Beverages,868
+2026-04,Aguas de la Costa,Beverages,744
+2026-04,Limpio Hogar,Cleaning,1194
+2026-04,Cloros del Norte,Cleaning,334
+2026-04,Pinos y Aromas,Cleaning,457
+2026-04,Cremas Alba,Cosmetics,653
+2026-04,Cabello y Piel,Cosmetics,373
+2026-04,Perfumes Rubí,Cosmetics,294
+2026-05,Refrescos La Sierra,Beverages,1338
+2026-05,Agua Manantial,Beverages,1619
+2026-05,Jugos del Valle Alto,Beverages,913
+2026-05,Aguas de la Costa,Beverages,793
+2026-05,Limpio Hogar,Cleaning,1216
+2026-05,Cloros del Norte,Cleaning,353
+2026-05,Pinos y Aromas,Cleaning,464
+2026-05,Cremas Alba,Cosmetics,653
+2026-05,Cabello y Piel,Cosmetics,403
+2026-05,Perfumes Rubí,Cosmetics,302
+2026-06,Refrescos La Sierra,Beverages,1321
+2026-06,Agua Manantial,Beverages,1627
+2026-06,Jugos del Valle Alto,Beverages,894
+2026-06,Aguas de la Costa,Beverages,800
+2026-06,Limpio Hogar,Cleaning,1250
+2026-06,Cloros del Norte,Cleaning,359
+2026-06,Pinos y Aromas,Cleaning,493
+2026-06,Cremas Alba,Cosmetics,697
+2026-06,Cabello y Piel,Cosmetics,402
+2026-06,Perfumes Rubí,Cosmetics,316
+2026-07,Refrescos La Sierra,Beverages,1349
+2026-07,Agua Manantial,Beverages,1560
+2026-07,Jugos del Valle Alto,Beverages,897
+2026-07,Aguas de la Costa,Beverages,766
+2026-07,Limpio Hogar,Cleaning,1218
+2026-07,Cloros del Norte,Cleaning,368
+2026-07,Pinos y Aromas,Cleaning,464
+2026-07,Cremas Alba,Cosmetics,666
+2026-07,Cabello y Piel,Cosmetics,398
+2026-07,Perfumes Rubí,Cosmetics,314
+2026-08,Refrescos La Sierra,Beverages,1260
+2026-08,Agua Manantial,Beverages,1453
+2026-08,Jugos del Valle Alto,Beverages,858
+2026-08,Aguas de la Costa,Beverages,752
+2026-08,Limpio Hogar,Cleaning,1185
+2026-08,Cloros del Norte,Cleaning,331
+2026-08,Pinos y Aromas,Cleaning,460
+2026-08,Cremas Alba,Cosmetics,624
+2026-08,Cabello y Piel,Cosmetics,389
+2026-08,Perfumes Rubí,Cosmetics,290
+2026-09,Refrescos La Sierra,Beverages,1175
+2026-09,Agua Manantial,Beverages,1379
+2026-09,Jugos del Valle Alto,Beverages,823
+2026-09,Aguas de la Costa,Beverages,692
+2026-09,Limpio Hogar,Cleaning,1087
+2026-09,Cloros del Norte,Cleaning,312
+2026-09,Pinos y Aromas,Cleaning,429
+2026-09,Cremas Alba,Cosmetics,585
+2026-09,Cabello y Piel,Cosmetics,346
+2026-09,Perfumes Rubí,Cosmetics,277
+2026-10,Refrescos La Sierra,Beverages,1102
+2026-10,Agua Manantial,Beverages,1332
+2026-10,Jugos del Valle Alto,Beverages,747
+2026-10,Aguas de la Costa,Beverages,661
+2026-10,Limpio Hogar,Cleaning,1032
+2026-10,Cloros del Norte,Cleaning,293
+2026-10,Pinos y Aromas,Cleaning,416
+2026-10,Cremas Alba,Cosmetics,541
+2026-10,Cabello y Piel,Cosmetics,339
+2026-10,Perfumes Rubí,Cosmetics,242
+2026-11,Refrescos La Sierra,Beverages,1040
+2026-11,Agua Manantial,Beverages,1222
+2026-11,Jugos del Valle Alto,Beverages,697
+2026-11,Aguas de la Costa,Beverages,608
+2026-11,Limpio Hogar,Cleaning,930
+2026-11,Cloros del Norte,Cleaning,271
+2026-11,Pinos y Aromas,Cleaning,381
+2026-11,Cremas Alba,Cosmetics,490
+2026-11,Cabello y Piel,Cosmetics,323
+2026-11,Perfumes Rubí,Cosmetics,242

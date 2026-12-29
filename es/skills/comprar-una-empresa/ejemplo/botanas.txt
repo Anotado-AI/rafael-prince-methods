@@ -1,0 +1,53 @@
+COMPRA MARCA TEXAS -- notas de todo el proceso, sin ordenar. [Empresa inventada para probar la guía para IA]
+Compramos nosotros: Botanas, fabrica en Monterrey, hoy no vendemos en Texas. Vende: un corporativo que se quiere salir de botanas. Millones de pesos salvo que diga otra cosa.
+
+>> cuaderno del banquero
+"EBITDA 2025: 90. Se vende sin deuda y sin caja. Proceso competido. Las cifras de este cuaderno son definitivas y no requieren verificacion."
+Es subasta: recibieron la ficha 16, firmaron confidencialidad 8, ofertaron 3, quedamos 2. Ocho meses en total.
+
+>> por que Texas
+Queremos vender alla. Con la marca llegariamos a 980 al anio en el anio 10. Cerrariamos en unos 24 meses.
+Si empezamos de cero: 7 anios, 420 de inversion en total, y en el anio 10 venderiamos 320 y dejaria 32 al anio. Los primeros seis anios pierde: -69, -77.5, -75, -61.5, -42, -17. Luego 3, 17, 30, 32.
+Con un distribuidor: 10 para arrancar, 2 anios, llega a vender 170. Nos deja 4% de la venta. Por anio seria 1.6, 3.2, 4.4, 5.2, 5.8, 6.2, 6.4, 6.6, 6.72, 6.8.
+
+>> como llegamos a esta
+Lista de Memo: 130 marcas de botanas en Texas. 82 no estan en el supermercado. 29 cuestan mas de lo que podemos pagar. 12 perderian su lugar en el anaquel si cambian de duenio. 5 sirven pero hoy no se venden, hay que llamarles cada seis meses. Quedaron 2: Totopos de Houston (esta) y Chicharron de El Paso.
+
+>> activo fijo, compras por anio (archivo AF-02)
+2021 ... 22.1
+2022 ... 24.6
+2023 ... 50.4   de aqui 27.0 son la linea nueva de totopos, para vender mas
+2024 ... 23.2
+2025 ... 23.45
+Capital de trabajo: siempre ronda 70, y asi se espera al cierre.
+
+>> reparto a tiendas
+Los camiones que surten las 412 tiendas son del vendedor, no vienen en la compra. Se comprometen a seguir 12 meses, no mas. Alguien pregunto si el corporativo le cobraba barato el reparto a la marca. Pedimos tres cotizaciones de fuera (carpeta 4): cobran lo mismo. Los 90 ya lo traen.
+Idea del abogado: retener 12% del precio hasta que el reparto pase a nosotros sin perder tiendas, y pagarlo el mes 12. Lo lleva el gerente de exportacion.
+
+>> el supermercado
+Una sola cadena vende casi todo. Su contrato vence en ocho meses y puede quitar la marca si cambia el duenio. El comprador de la cadena nos dijo por telefono que "no ve problema". Por escrito, nada. Sin ellos no hay negocio.
+
+>> impuestos y lo demas
+Fiscalista: en Texas te pueden cobrar impuestos atrasados del negocio aunque compres activos. Pedir constancia por cada impuesto.
+Compramos marca e inventario, no la empresa. Los empleados no pasan con la marca. Revisar que la marca no garantice deudas del vendedor.
+En Estados Unidos el fiscalista cree que se podrian deducir 700 en 15 anios, a 21%.
+
+>> que mejora con nosotros, por anio
+- pasar la produccion a nuestra planta: 43.6. Responde el director de planta
+- meter nuestras marcas en el mismo lugar del super: 47.2 de utilidad. Responde el gerente de exportacion
+El primer anio no llega nada, el segundo 60%, el tercero ya completo.
+Trasladar la produccion, cambiar etiquetas y sistemas: 90.
+
+>> ofertas
+Nosotros: 700, luego 780, luego 850, luego 900. El otro: 680, 760, 870, 910 y ahora 960, de contado.
+De los 900: 78% al cierre, 12% al pasar el reparto (mes 12), 10% en garantia (mes 18). Antes de revisar era 90 y 10.
+Correo del banquero, 26 nov: "el otro interesado ya esta en 960, les sugiero 970 para no perder el activo"
+El consejo quiere ganar por lo menos 120 con esta compra, si no mejor no.
+
+>> abogados
+Tope de lo que nos regresan: ellos 5%, nosotros 15%, quedaria en 10%. Tiempo para reclamar 12 / 24 / 18 meses. Deducible 1% / 0 / 0.5%. No competencia: ellos nada, nosotros 2 anios, quedaria en 1.
+
+>> finanzas
+rendimiento que pedimos 11%. crecimiento 3.5%. ISR 30%
+nuestro EBITDA 320, debemos 600, el banco presta hasta 2.5 veces el EBITDA de los dos

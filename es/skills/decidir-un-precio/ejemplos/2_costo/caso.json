@@ -1,0 +1,50 @@
+{
+ "situacion": "costo",
+ "empresa": "Envases Colorín",
+ "producto": "botellas de plástico",
+ "unidad": "tarima",
+ "competidor": "la otra planta",
+ "moneda": "MXN",
+ "fecha": "10 de diciembre de 2026",
+ "lo_que_subio": "la resina más cara",
+ "datos": {
+  "lista": {"valor": 2400, "de": "lista_de_precios.csv, renglón 3"},
+  "descuentos": [
+   {"nombre": "Por volumen", "monto": 144, "de": "lista_de_precios.csv, renglón 4"},
+   {"nombre": "Por pronto pago", "monto": 48, "de": "lista_de_precios.csv, renglón 5"},
+   {"nombre": "Por flete", "monto": 108, "de": "lista_de_precios.csv, renglón 6"}
+  ],
+  "costo": {"valor": "600+510+260+190", "de": "costos.txt, suma de los cuatro renglones, sin renta ni sueldos"},
+  "sube_costo": {"valor": "25*(28.40-24)", "de": "facturas_resina.csv, renglones 3 y 4, por los 25 kilos de costos.txt"},
+  "sube_precio": {"valor": 160, "de": "correo_ventas.txt, segundo párrafo"},
+  "volumen": {"valor": 85736, "de": "ventas_por_cliente.csv, diciembre de 2025 a noviembre de 2026, sin el renglón repetido"}
+ },
+ "grupos": [
+  {"nombre": "Bebidas", "volumen": 48955, "de": "ventas_por_cliente.csv", "se_irian": {"valor": "0.071*160/140", "supuesto": "Se fue 7.1% con los $140 de septiembre de 2025; aquí va ajustado en proporción a $160"}},
+  {"nombre": "Limpieza", "volumen": 22165, "de": "ventas_por_cliente.csv", "se_irian": {"valor": "0.25*160/140", "supuesto": "Se fue 25% con los $140 de septiembre de 2025; aquí va ajustado en proporción a $160"}},
+  {"nombre": "Cosméticos", "volumen": 14616, "de": "ventas_por_cliente.csv", "se_irian": {"valor": "0.13*160/140", "supuesto": "Se fue 13% con los $140 de septiembre de 2025; aquí va ajustado en proporción a $160"}}
+ ],
+ "fechas": [
+  {"nombre": "febrero", "vende": "4*12000", "cabe": "(6-4)*12000", "espera": 0, "supuesto": "Cuatro de sus seis líneas trabajan en invierno, según un cliente (correo_ventas.txt)"},
+  {"nombre": "junio", "vende": "6*12000", "cabe": 2500, "espera": 4, "supuesto": "Desde mayo no se dan abasto (correo_ventas.txt); solo le queda el tiempo extra"}
+ ],
+ "cliente_clave": {
+  "nombre": "Refrescos La Sierra",
+  "volumen": 14137,
+  "cambiar": [
+   {"nombre": "Moldes de dos botellas", "monto": "2*700000"},
+   {"nombre": "Pruebas en su línea", "monto": 500000},
+   {"nombre": "Riesgo de parar", "monto": "6000000*0.10"}
+  ],
+  "supuesto": "Los moldes salen de cotizacion_moldes.txt; las pruebas y el riesgo de parar son estimación"
+ },
+ "prueba": {"donde": "los tres clientes de cosméticos", "dura": "las primeras dos semanas de febrero", "aviso": "Manda el aviso por escrito antes del 18 de diciembre, porque el contrato pide 45 días", "decide": "la Dirección General"},
+ "contradicciones": [
+  {"texto": "Ventas propone subir 18% porque la resina subió 18%. La resina es $600 de los $1,560 que cuesta una tarima, así que el costo subió $110 y no 18%", "fuente": "costos.txt y facturas_resina.csv"},
+  {"texto": "Ventas dice que con el aumento pasado no se fue nadie. Se fue 14% de la venta, y Cloros del Norte compra menos de la mitad que antes", "fuente": "ventas_por_cliente.csv"}
+ ],
+ "faltan": [
+  {"dato": "Por qué Cloros del Norte compra menos", "a_quien": "su vendedor", "decide_que": "Si fue por calidad y no por precio, se irían menos clientes que en esta cuenta"},
+  {"dato": "Lo que le cuesta a Refrescos La Sierra parar su línea un día", "a_quien": "su gerente de planta", "decide_que": "Dice hasta cuánto le puedes subir"}
+ ]
+}

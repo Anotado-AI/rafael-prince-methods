@@ -1,0 +1,12 @@
+DECIDIR UN PRECIO
+Para usar con una IA que abra carpetas. No necesitas saber programar.
+
+1. Usa la cuenta de tu empresa. El asistente recibe todo lo que pongas en la carpeta de tu caso.
+2. Crea una carpeta nueva y pon ahí este .zip junto con tus documentos: convenio o contrato, lista de precios, facturas, ventas de dos años, hoja de costos, correos y cotizaciones. No tienen que estar completos ni ordenados. Luego ábrela con una IA de escritorio que lea carpetas de tu computadora.
+3. Escribe: «Usa la guía de esta carpeta (en .zip o descomprimida), lee SKILL.md completo y ayúdame a decidir este precio». Cuenta en dos renglones qué pasó y qué día tienes que contestar.
+
+Te hará pocas preguntas y te entregará una respuesta corta junto con una hoja para tu junta (nota.html) con las cuentas, tu límite y lo que falta saber.
+
+Revisa los supuestos antes de usarla. Esa hoja dice hasta dónde puedes ceder: no se la mandes a tu cliente. Y con tu competidor no hables de precios, porque es ilegal.
+
+En ejemplos/ hay tres casos inventados y resueltos: un cliente que pide un descuento, un costo que subió y un competidor más barato.

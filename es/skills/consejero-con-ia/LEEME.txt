@@ -1,0 +1,27 @@
+CONSEJERO CON IA
+Para usar con una IA que abra carpetas. No necesitas saber programar.
+
+QUÉ HACE
+Le das los papeles de tu próxima junta, las actas anteriores y tu caja. Compara la propuesta con lo que pasó en decisiones parecidas y te entrega una página con su postura, el mayor riesgo con su cuenta, qué lo haría cambiar de opinión y qué falta por saber.
+
+ANTES DE EMPEZAR
+1. Entra con la cuenta de tu empresa. El asistente recibe todo lo que le adjuntes.
+2. Crea una carpeta nueva, pon ahí este .zip junto con tus documentos, ábrela con tu IA y pega uno de los mensajes de abajo. Escoge el modo en que tu IA te pide permiso antes de cambiar archivos. Si prefieres adjuntar el .zip en el chat en vez de abrir la carpeta, súbelo junto con tus documentos.
+
+PRUÉBALO EN CINCO MINUTOS
+El zip trae los papeles revueltos de una distribuidora inventada. Si adjuntas este .zip en el chat en vez de dejarlo en la carpeta, súbelo en cada conversación.
+1. Abre una conversación nueva y escribe: «Usa consejero-con-ia con su carpeta ejemplo/papeles_de_la_junta. Hoy es 10 de diciembre de 2026 y la junta es el jueves 17. ¿Qué harías?»
+   No debe autorizar el centro de $180 millones como viene: con el historial de la empresa, la caja bajaría a $13 millones y el banco exige $40 millones.
+2. En la misma conversación: «Estamos en la junta. Proponen una etapa de $100 millones, con crédito de $90, pagos de $3 al mes y lo demás igual. Dejaría $4 millones al mes. ¿Cambia tu recomendación?»
+   Debe cambiar: la caja no baja de $54 millones con el promedio de las obras anteriores, ni de $42 millones con la peor.
+3. En una conversación nueva: «Usa consejero-con-ia. Es lunes 4 de enero de 2027: haz la revisión de cada lunes con su carpeta ejemplo/papeles_del_lunes».
+   Debe avisarte que ya puedes firmar y que la oferta del banco vence el 15 de enero.
+
+ÚSALO EN TU PRÓXIMA JUNTA
+1. Abre una conversación nueva y adjunta los papeles de la junta, las actas anteriores y tu caja (y este .zip, si no está ya en la carpeta). No tienen que estar ordenados. Incluye todas las actas que puedas: con la presentación sola los errores casi nunca se ven, porque en las actas está cómo salieron las decisiones parecidas.
+2. Escribe: «Usa consejero-con-ia y dime qué harías con lo que vamos a votar». No le digas qué opinas tú hasta leer su postura: así recibes una opinión que no parte de la tuya.
+
+PREPARA LA CARPETA DE TU EMPRESA
+Para dejarlo listo para tus siguientes juntas, escribe: «Usa consejero-con-ia y ayúdame a preparar la carpeta del consejero». Te guía para definir las cifras oficiales con Finanzas, armar el historial de decisiones, escribir la hoja de lo que no está escrito y probarlo con cinco decisiones pasadas.
+
+El consejo decide y firma. Es una opinión y no sustituye a tu abogado, tu contador ni tu auditor.

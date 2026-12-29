@@ -1,0 +1,46 @@
+{
+ "situation": "rival",
+ "company": "Idiomas Jacaranda",
+ "product": "English classes",
+ "unit": "student",
+ "place": "school",
+ "competitor": "Inglés Fácil",
+ "plan_name": "a basic plan",
+ "currency": "MXN",
+ "date": "December 10, 2026",
+ "data": {
+  "list_price": {"value": 1450, "from": "price_list.csv, row 2"},
+  "discounts": [
+   {"name": "Sibling discount", "amount": 90, "from": "price_list.csv, row 3"},
+   {"name": "Free enrollment", "amount": 60, "from": "price_list.csv, row 4"}
+  ],
+  "unit_cost": {"value": "95+35+50", "from": "costs.csv, rows 2 to 4, without teachers or rent, which do not go down when a student leaves"},
+  "places": {"value": 12, "from": "centro_director_email.txt, first paragraph"},
+  "facing": {"value": "1+4", "from": "competitor_flyer.txt: Centro and the four opening soon"},
+  "competitor_price": {"value": "790+1200/12", "from": "competitor_flyer.txt, with the $1,200 enrollment fee spread over 12 months"},
+  "competitor_low_price": {"value": 740, "assumed": "It would drop the enrollment fee and another $50"},
+  "plan_price": {"value": 950, "from": "centro_director_email.txt, second paragraph"},
+  "competitor_fixed_cost": {"value": "110000+8*15000", "assumed": "Rent for a space that size from listings in the area, plus one teacher for each of the eight classrooms visible from the street"},
+  "new_customers": {"value": 330, "assumed": "Eight nearly full classrooms hold about 400 students, and around 70 came from your schools"},
+  "new_customers_if_lower": {"value": 380, "assumed": "It only has room for about 50 more"},
+  "new_if_you_match": {"value": 120, "assumed": "At the same price, about a third of the students it attracted would choose you"},
+  "match_gap": {"value": 200, "assumed": "With a $200 gap, nobody new chooses you on price"},
+  "new_if_plan": {"value": 60, "assumed": "Half as many as if you match, because the plan includes less"},
+  "plan_gap": {"value": 150, "assumed": "With a $150 gap, nobody new takes the plan"},
+  "taken_from_competitor": {"value": 0.6, "assumed": "Six in ten of your new students would have joined Inglés Fácil"}
+ },
+ "groups": [
+  {"name": "Certification and adults", "customers": 260, "from": "students_by_school.csv, average of the other four schools in November", "leave": {"value": 0.037, "from": "students_by_school.csv, Centro against the other four since February 2026"}, "take_plan": {"value": 0.40, "assumed": "What happened at Universidad in 2024, according to centro_director_email.txt"}},
+  {"name": "Children", "customers": 343, "from": "students_by_school.csv, same", "leave": {"value": 0.086, "from": "students_by_school.csv, same"}, "take_plan": {"value": 0.60, "assumed": "Universidad in 2024, same"}},
+  {"name": "Conversation club", "customers": 104, "from": "students_by_school.csv, same", "leave": {"value": 0.31, "from": "students_by_school.csv, same"}, "take_plan": {"value": 0.80, "assumed": "Universidad in 2024, same"}}
+ ],
+ "conflicts": [
+  {"text": "The director says Centro lost 200 students and all the children are leaving. Compared with the other schools it lost about 70, and 8.6% of the children left", "source": "students_by_school.csv"},
+  {"text": "The flyer says $790. With the $1,200 annual enrollment fee, a student pays $890 a month", "source": "competitor_flyer.txt, fine print"},
+  {"text": "The cost sheet says $660 per student. If one leaves you only save $180: teachers and rent still get paid", "source": "costs.csv"}
+ ],
+ "missing": [
+  {"item": "How many conversation club students would stay for a better or shorter schedule", "who_has_it": "the director of the Centro school", "why": "31% of that group leaves, and you can retain them without touching the price"},
+  {"item": "The lease for the Inglés Fácil site, or listings for similar spaces", "who_has_it": "a broker in the area", "why": "It shows how many students it needs to stay open"}
+ ]
+}

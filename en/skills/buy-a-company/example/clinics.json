@@ -1,0 +1,817 @@
+{
+ "id": "veterinarias",
+ "name": "Vet Chain",
+ "target": "25 clinics from other owners",
+ "seller": "The owner, with no successor",
+ "unit": "clinic",
+ "units": "clinics",
+ "drawing": "veterinarias",
+ "how_many": 25,
+ "per_year": 11,
+ "purchase_month": 20,
+ "rate": 12,
+ "growth": 3,
+ "tax": 30,
+ "measure": "Clinics in the chain",
+ "today": 25,
+ "reaches": 50,
+ "series": [
+  25,
+  25,
+  29,
+  40,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50
+ ],
+ "paths": [
+  {
+   "name": "Open",
+   "takes": 7,
+   "cost": 118,
+   "every_year": 0,
+   "reaches": 50,
+   "leaves": "",
+   "money": [],
+   "value": -8.5282,
+   "series": [
+    25,
+    28,
+    32,
+    36,
+    39,
+    43,
+    47,
+    50,
+    50,
+    50,
+    50
+   ]
+  },
+  {
+   "name": "Franchise",
+   "takes": 4,
+   "cost": 12,
+   "every_year": 0,
+   "reaches": 50,
+   "leaves": "",
+   "money": [],
+   "value": 11.94,
+   "series": [
+    25,
+    31,
+    38,
+    44,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ]
+  }
+ ],
+ "ebitda": 1.6,
+ "stand_alone": 6.4,
+ "stand_alone_note": "4 times $1.6 EBITDA",
+ "reasons": [
+  {
+   "name": "Joint purchasing",
+   "yearly": "",
+   "worth": 1.8,
+   "owner": "Purchasing",
+   "note": "Discounted medicine and food"
+  },
+  {
+   "name": "Longer hours",
+   "yearly": "",
+   "worth": 2.6,
+   "owner": "Medical director",
+   "note": "Clinics take turns on night shifts"
+  }
+ ],
+ "integration": 0.8,
+ "integration_note": "Equipment, systems, and permits",
+ "minimum_gain": 1,
+ "loan": {
+  "own": 52,
+  "acquired": 17.6,
+  "owed": 90,
+  "times": 2.5
+ },
+ "debt_note": "2.5 × chain EBITDA",
+ "funnel": {
+  "what": "clinics in the region",
+  "total": 800,
+  "end": "in the year",
+  "of": "7 of the 30 finalists",
+  "no": "Out",
+  "yes": "Stays"
+ },
+ "filters": [
+  {
+   "why": "have a single vet",
+   "leave": 540,
+   "call_list": 0
+  },
+  {
+   "why": "fit, but the owner wouldn’t talk",
+   "leave": 170,
+   "call_list": 1
+  },
+  {
+   "why": "can’t verify their profit",
+   "leave": 60,
+   "call_list": 0
+  },
+  {
+   "why": "only 15 negotiations at a time",
+   "leave": 15,
+   "call_list": 1
+  },
+  {
+   "why": "ask more than they are worth to you",
+   "leave": 4,
+   "call_list": 0
+  }
+ ],
+ "criteria": [
+  {
+   "name": "Two or more vets",
+   "weight": 25
+  },
+  {
+   "name": "Proven profit",
+   "weight": 25
+  },
+  {
+   "name": "Rent on the books",
+   "weight": 20
+  },
+  {
+   "name": "Vet stays",
+   "weight": 20
+  },
+  {
+   "name": "Price",
+   "weight": 10
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Toluca",
+   "notes": [
+    5,
+    4,
+    5,
+    4,
+    4
+   ],
+   "stays": 1,
+   "years": ""
+  },
+  {
+   "name": "Puebla",
+   "notes": [
+    4,
+    5,
+    4,
+    4,
+    3
+   ],
+   "stays": 1,
+   "years": ""
+  },
+  {
+   "name": "León",
+   "notes": [
+    4,
+    4,
+    4,
+    5,
+    4
+   ],
+   "stays": 1,
+   "years": ""
+  },
+  {
+   "name": "Celaya",
+   "notes": [
+    4,
+    4,
+    5,
+    3,
+    4
+   ],
+   "stays": 1,
+   "years": ""
+  },
+  {
+   "name": "Pachuca",
+   "notes": [
+    3,
+    4,
+    1,
+    4,
+    4
+   ],
+   "stays": 0,
+   "years": ""
+  },
+  {
+   "name": "Morelia",
+   "notes": [
+    4,
+    4,
+    4,
+    1,
+    3
+   ],
+   "stays": 0,
+   "years": ""
+  },
+  {
+   "name": "Irapuato",
+   "notes": [
+    4,
+    3,
+    4,
+    4,
+    1
+   ],
+   "stays": 0,
+   "years": ""
+  }
+ ],
+ "window": {
+  "what": "Age of the fifteen owners",
+  "axis": "",
+  "from": "",
+  "end": "",
+  "band": [],
+  "note": "Number of owners",
+  "groups": [
+   {
+    "name": "Under 55",
+    "count": 2,
+    "note": "Still too early",
+    "yes": 0
+   },
+   {
+    "name": "55 to 60",
+    "count": 3,
+    "note": "Reach out here",
+    "yes": 1
+   },
+   {
+    "name": "61 to 70",
+    "count": 8,
+    "note": "62 of every 100 plan to retire at this age",
+    "yes": 1
+   },
+   {
+    "name": "71 or older",
+    "count": 2,
+    "note": "24 of every 100 plan to wait until this age",
+    "yes": 0
+   }
+  ]
+ },
+ "people": [
+  {
+   "name": "Vet who sold to you",
+   "role": "introduces",
+   "today": 3,
+   "at_offer": 3,
+   "how": "You already know them"
+  },
+  {
+   "name": "Second vet",
+   "role": "influences",
+   "today": 1,
+   "at_offer": 2,
+   "how": "The owner introduces you"
+  },
+  {
+   "name": "Accountant",
+   "role": "influences",
+   "today": 1,
+   "at_offer": 2,
+   "how": "You reach out"
+  },
+  {
+   "name": "Spouse",
+   "role": "veto",
+   "today": 0,
+   "at_offer": 2,
+   "how": "The owner introduces you"
+  },
+  {
+   "name": "The owner",
+   "role": "signs",
+   "today": 1,
+   "at_offer": 3,
+   "how": "The vet introduces you"
+  }
+ ],
+ "process": {
+  "how": "direct",
+  "what": "Month each stage starts",
+  "note": "Direct deal with each owner",
+  "stages": [
+   {
+    "figure": "Month 0",
+    "docs": "Coffee and an NDA",
+    "you_know": "Why they sell and when",
+    "binds": "To keep it confidential",
+    "object": "cafe",
+    "level": 1
+   },
+   {
+    "figure": "Month 8",
+    "docs": "One-page letter of intent (LOI)",
+    "you_know": "How much they ask",
+    "binds": "To pay your costs, and no other buyers",
+    "object": "carta",
+    "level": 1
+   },
+   {
+    "figure": "Month 9",
+    "docs": "Numbers, building, and staff",
+    "you_know": "What it earns after rent",
+    "binds": "To pay for due diligence",
+    "object": "archivo",
+    "level": 2
+   },
+   {
+    "figure": "Month 12",
+    "docs": "The same contract for everyone",
+    "you_know": "Which vets stay",
+    "binds": "To buy, if the conditions are met",
+    "object": "contratos",
+    "level": 4
+   }
+  ]
+ },
+ "deal_form": "assets",
+ "no_stock": 1,
+ "pieces": [
+  {
+   "name": "Permits and lease",
+   "stock": 0,
+   "assets": 1,
+   "type": "consent"
+  },
+  {
+   "name": "Staff and seniority",
+   "stock": 0,
+   "assets": 1,
+   "type": "bad"
+  },
+  {
+   "name": "Debts and lawsuits",
+   "stock": 0,
+   "assets": 0,
+   "type": "bad"
+  },
+  {
+   "name": "Unpaid taxes",
+   "stock": 0,
+   "assets": 1,
+   "type": "bad"
+  }
+ ],
+ "tax_shield": {
+  "base": "",
+  "years": 15,
+  "tax": 30
+ },
+ "letter": {
+  "price": 7.5,
+  "note": "to be confirmed",
+  "what": "One-page letter of intent (LOI)",
+  "lines": [
+   {
+    "name": "What it buys",
+    "says": "Equipment and customers",
+    "binds": 0
+   },
+   {
+    "name": "Exclusivity",
+    "says": "60 days, extendable",
+    "binds": 1
+   },
+   {
+    "name": "Confidentiality",
+    "says": "Still in force",
+    "binds": 1
+   },
+   {
+    "name": "Costs",
+    "says": "Each side pays its own",
+    "binds": 1
+   },
+   {
+    "name": "Law and courts",
+    "says": "Mexico",
+    "binds": 1
+   }
+  ]
+ },
+ "findings": [
+  {
+   "area": "Finance",
+   "what": "Rent was missing: earns $1.4, not $1.6",
+   "goes_to": "price",
+   "action": "Maximum price drops from $9 to $8.2",
+   "amount": 0.8,
+   "owner": "Accountant"
+  },
+  {
+   "area": "Tax",
+   "what": "Reported everything it sold",
+   "goes_to": "nothing",
+   "action": "The price stays the same",
+   "amount": "",
+   "owner": ""
+  },
+  {
+   "area": "Legal",
+   "what": "The seller owns the building",
+   "goes_to": "condition",
+   "action": "Lease signed for five years",
+   "amount": "",
+   "owner": "Lawyers"
+  },
+  {
+   "area": "Team",
+   "what": "Staff keep their seniority",
+   "goes_to": "escrow",
+   "action": "The owner covers earlier debts",
+   "amount": 0.1,
+   "owner": "Lawyers"
+  },
+  {
+   "area": "Operations",
+   "what": "The owner is the licensed vet",
+   "goes_to": "condition",
+   "action": "Agrees to stay two years",
+   "amount": "",
+   "owner": "Medical director"
+  }
+ ],
+ "payments": [
+  {
+   "name": "escrow",
+   "short": "Escrow",
+   "month": 12,
+   "at_offer": 10,
+   "final": 10,
+   "type": "escrow"
+  },
+  {
+   "name": "if customers stay",
+   "short": "Customers",
+   "month": 24,
+   "at_offer": 20,
+   "final": 20,
+   "type": "contingent"
+  }
+ ],
+ "price": "",
+ "debt": 0,
+ "cash": 0,
+ "shortfall": 0,
+ "contracts": [
+  {
+   "name": "Purchase agreement",
+   "with": "The owner",
+   "covers": "The same contract for all",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Lease",
+   "with": "The landlord",
+   "covers": "Five years, plus a five-year option",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Vet services",
+   "with": "The selling vet",
+   "covers": "Agreement to stay two years",
+   "drawing": "contrato",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Escrow",
+   "with": "The owner",
+   "covers": "$0.75 for 12 months",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 1
+  },
+  {
+   "name": "Non-compete",
+   "with": "The owner",
+   "covers": "One year without opening nearby",
+   "drawing": "carta",
+   "seller_side": 1,
+   "done": 1
+  }
+ ],
+ "clauses": [
+  {
+   "name": "Cap on what you can claim",
+   "key": "cap",
+   "measure_unit": "%",
+   "seller_side": 5,
+   "you": 20,
+   "agreed": 10
+  },
+  {
+   "name": "Time to claim",
+   "key": "period",
+   "measure_unit": "months",
+   "seller_side": 6,
+   "you": 18,
+   "agreed": 12
+  },
+  {
+   "name": "Deductible",
+   "key": "deductible",
+   "measure_unit": "%",
+   "seller_side": 1,
+   "you": 0,
+   "agreed": 0.5
+  },
+  {
+   "name": "Money in escrow",
+   "key": "escrow",
+   "measure_unit": "%",
+   "seller_side": 0,
+   "you": 15,
+   "agreed": 10
+  },
+  {
+   "name": "Non-compete",
+   "key": "non_compete",
+   "measure_unit": "years",
+   "seller_side": 0,
+   "you": 2,
+   "agreed": 1
+  }
+ ],
+ "claim": 0.3,
+ "rounds": {
+  "type": "list",
+  "you": [],
+  "other": []
+ },
+ "conditions": [
+  {
+   "name": "Building",
+   "what": "Lease signed for five years",
+   "done": 1
+  },
+  {
+   "name": "Vet",
+   "what": "Agrees to stay two years",
+   "done": 1
+  },
+  {
+   "name": "Permits",
+   "what": "Permits up to date",
+   "done": 1
+  },
+  {
+   "name": "Your loan",
+   "what": "The bank wires the funds",
+   "done": 1
+  }
+ ],
+ "handover": [
+  {
+   "name": "Equipment",
+   "what": "Signed inventory and invoice"
+  },
+  {
+   "name": "Employees",
+   "what": "Notice of employer change"
+  },
+  {
+   "name": "Building",
+   "what": "Keys and lease in your name"
+  }
+ ],
+ "notes": {
+  "thesis": [
+   [
+    "Buys",
+    "Clinics with two or more vets"
+   ],
+   [
+    "Skips",
+    "Practices with a single vet"
+   ],
+   [
+    "Run by",
+    "The selling vet, for two years"
+   ]
+  ],
+  "window": [
+   [
+    "Signal",
+    "Stopped replacing equipment"
+   ],
+   [
+    "Reach out",
+    "From age 55, without price talk"
+   ],
+   [
+    "Goes cold",
+    "When a child takes over"
+   ]
+  ],
+  "map": [
+   [
+    "Month 1",
+    "The vet who already sold introduces you"
+   ],
+   [
+    "Month 4",
+    "You ask about retirement plans"
+   ],
+   [
+    "Month 8",
+    "Lunch with the owner and spouse"
+   ]
+  ],
+  "plan_b": [
+   [
+    "Theirs",
+    "Keep working or leave it to a child"
+   ],
+   [
+    "To improve it",
+    "Negotiate with 15 owners at once"
+   ]
+  ],
+  "structure": [
+   [
+    "Chooses",
+    "Assets: there is no stock"
+   ],
+   [
+    "New equity",
+    "Works if the vet wants to stay a partner"
+   ],
+   [
+    "Watch out",
+    "Staff transfer with their seniority"
+   ]
+  ],
+  "payment": [
+   [
+    "Found",
+    "Owner’s building, with no rent charged"
+   ],
+   [
+    "EBITDA",
+    "$1.6 without rent, $1.4 with rent"
+   ],
+   [
+    "The others",
+    "$70 at closing and up to $30 later, per $100"
+   ],
+   [
+    "Called off if",
+    "The vets leave with the owner"
+   ]
+  ],
+  "check": [
+   [
+    "Debts",
+    "What you don’t assume stays with the seller"
+   ],
+   [
+    "Medicines",
+    "Counted that day and paid separately"
+   ]
+  ]
+ },
+ "scale": {
+  "rutas": [
+   0,
+   60,
+   25
+  ],
+  "plan_b": [
+   5,
+   11,
+   2
+  ],
+  "tope": [
+   0,
+   12,
+   3
+  ],
+  "revision": [
+   0,
+   10,
+   5
+  ]
+ },
+ "review_text": {
+  "what": "Maximum price for that clinic",
+  "n": "If it pays rent"
+ },
+ "assumptions": [],
+ "requests": [],
+ "deals": [
+  {
+   "name": "Clinic 1",
+   "asks": 5.8,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 2",
+   "asks": 6.4,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 3",
+   "asks": 6.9,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 4",
+   "asks": 7.2,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 5",
+   "asks": 7.5,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 6",
+   "asks": 7.7,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 7",
+   "asks": 7.9,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 8",
+   "asks": 8.1,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 9",
+   "asks": 8.3,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 10",
+   "asks": 8.5,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 11",
+   "asks": 8.7,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 12",
+   "asks": 8.9,
+   "reviewed": 1
+  },
+  {
+   "name": "Clinic 13",
+   "asks": 9.8,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 14",
+   "asks": 10.4,
+   "reviewed": 0
+  },
+  {
+   "name": "Clinic 15",
+   "asks": 11.2,
+   "reviewed": 0
+  }
+ ]
+}

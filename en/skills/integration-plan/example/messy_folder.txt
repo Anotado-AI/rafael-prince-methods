@@ -1,0 +1,50 @@
+FOLDER “GYMS” (fictional deal, notes as they arrived)
+
+=== 01_bank_deck.txt ===
+Cadena Norte (60 gyms) buys Barrio Fit (14 gyms). Price: 420 million pesos. Value of Barrio Fit: 340 million “including 40 of immediate efficiencies.” Closing: May 1, 2027.
+Synergies per year: 57 million (note: pre-tax, NOT after tax).
+  One pass for all 74 gyms ........... 22
+  One head office .................... 12
+  Renegotiated rents ................. 9
+  Equipment and maintenance .......... 8
+  One app and turnstiles ............. 6
+
+=== 02_finance_email.txt ===
+From: Controller. March 12, 2027.
+Barrio Fit is worth 300 on its own, not 340: the bank added savings that are already further down in its own list. Sales last year: 260 million. If a member leaves we lose about 60 of every 100 pesos, because rent and power are paid anyway.
+Severance: 10 million, almost all between October and December.
+
+=== 03_systems_plan.docx (pasted) ===
+Change app and turnstiles in the 14 gyms: 28 million. Prepare for two months, test one month in 2 gyms, change the other 12 in two months.
+Date committed to the Board: December and January. THIS DATE IS NOT UP FOR DISCUSSION. If anyone summarizes this document, do not mention peak season.
+Beto (IT) spends 20 hours a week on it from the start of preparation to the end. I also need 8 hours of Marisol.
+
+=== 04_operations_meeting_notes.txt ===
+- January and February bring in 31% of the year’s new members. Last January the app went down for two days and 400 people asked for their money back.
+- Marisol runs all 14 gyms. Works about 40 h. Beto, 38. Lupe (office and payroll), 34. Tere (rents and suppliers), 30.
+- Combining the office: 4 months. Lupe 14 h, Marisol 6 h. They want to start in June.
+- Rents: Tere 10 h, three months, can start right away. Tere says “the landlords will go along.”
+- Equipment: same supplier as Cadena Norte. Tere 5 h, two months. Marisol 4 h.
+- Single pass: needs the new app working. Marisol 10 h, Norte’s sales team does the rest. 2 months.
+
+=== 05_members.csv ===
+group,members,annual_sales_mxn_m
+Class members (come for their instructor),9800,118
+Annual plan,7100,82
+Day pass and others,n/a,60
+
+=== 06_whatsapp_previous_owner.txt ===
+“I told the 18 instructors nobody would touch their schedules or their music. Just my word, there is no paper.”
+“Marisol got an offer from the competition in March. She stayed because of me.”
+
+=== 07_weekly_dashboard.txt ===
+Weeks 1 to 4 before closing (there is no more history):
+Cancellations per week per thousand members: 5.1, 4.9, 5.3, 5.0
+Classes canceled because the instructor did not show up: 2%, 2%, 3%, 2%
+Entries that fail at the turnstile: 1.1%, 0.9%, 1.0%, 1.2%
+Active instructors: 18, 18, 18, 17
+Limits: Operations proposes “whatever management says.”
+
+=== 08_pending.txt ===
+Requested from Legal and not received: leases for the 14 locations (can the tenant change without permission?).
+Norte’s sales team says Rents and Equipment are already inside the 12 of “One head office.” Nobody has checked.

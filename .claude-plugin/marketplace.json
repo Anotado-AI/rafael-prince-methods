@@ -1,0 +1,22 @@
+{
+  "name": "rafael-prince",
+  "description": "Nine business decision methods by Rafael Prince, with guides for your AI assistant and apps that run in your browser with no setup. In English and Spanish.",
+  "owner": {
+    "name": "Rafael Prince",
+    "url": "https://rafaelprince.com"
+  },
+  "plugins": [
+    {
+      "name": "metodos-rafael-prince",
+      "displayName": "Métodos de Rafael Prince (español)",
+      "source": "./es",
+      "description": "Nueve guías para decisiones difíciles en una empresa: productos digitales, organizaciones AI first, consejeros con IA, valuación, compra e integración de empresas, carteras de crédito, contratos colectivos y precios."
+    },
+    {
+      "name": "rafael-prince-methods",
+      "displayName": "Rafael Prince's methods (English)",
+      "source": "./en",
+      "description": "Nine guides for hard business decisions: digital products, AI-first organizations, AI board advisors, company valuation, M&A and integration, loan portfolios, union contracts, and pricing."
+    }
+  ]
+}

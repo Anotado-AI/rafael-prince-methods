@@ -1,0 +1,50 @@
+{
+ "situation": "cost",
+ "company": "Envases Colorín",
+ "product": "plastic bottles",
+ "unit": "pallet",
+ "competitor": "the other plant",
+ "currency": "MXN",
+ "date": "December 10, 2026",
+ "what_went_up": "higher resin costs",
+ "data": {
+  "list_price": {"value": 2400, "from": "price_list.csv, row 3"},
+  "discounts": [
+   {"name": "Volume discount", "amount": 144, "from": "price_list.csv, row 4"},
+   {"name": "Early payment", "amount": 48, "from": "price_list.csv, row 5"},
+   {"name": "Freight", "amount": 108, "from": "price_list.csv, row 6"}
+  ],
+  "unit_cost": {"value": "600+510+260+190", "from": "costs.txt, the four lines, without rent or salaries"},
+  "cost_increase": {"value": "25*(28.40-24)", "from": "resin_invoices.csv, rows 3 and 4, times the 25 kilos in costs.txt"},
+  "price_increase": {"value": 160, "from": "sales_email.txt, second paragraph"},
+  "volume": {"value": 85736, "from": "sales_by_customer.csv, December 2025 to November 2026, without the duplicate row"}
+ },
+ "groups": [
+  {"name": "Beverages", "volume": 48955, "from": "sales_by_customer.csv", "would_leave": {"value": "0.071*160/140", "assumed": "Volume dropped 7.1% after the $140 increase in September 2025; scaled to $160"}},
+  {"name": "Cleaning", "volume": 22165, "from": "sales_by_customer.csv", "would_leave": {"value": "0.25*160/140", "assumed": "Volume dropped 25% after the $140 increase in September 2025; scaled to $160"}},
+  {"name": "Cosmetics", "volume": 14616, "from": "sales_by_customer.csv", "would_leave": {"value": "0.13*160/140", "assumed": "Volume dropped 13% after the $140 increase in September 2025; scaled to $160"}}
+ ],
+ "dates": [
+  {"name": "February", "sells": "4*12000", "can_take": "(6-4)*12000", "wait_months": 0, "assumed": "Four of its six lines run in winter, according to a customer (sales_email.txt)"},
+  {"name": "June", "sells": "6*12000", "can_take": 2500, "wait_months": 4, "assumed": "From May onward it runs at capacity (sales_email.txt); only overtime is left"}
+ ],
+ "key_customer": {
+  "name": "Refrescos La Sierra",
+  "volume": 14137,
+  "switching_costs": [
+   {"name": "Molds for two bottles", "amount": "2*700000"},
+   {"name": "Trials on its line", "amount": 500000},
+   {"name": "Risk of a stoppage", "amount": "6000000*0.10"}
+  ],
+  "assumed": "The molds come from mold_quote.txt; the trials and the risk of a stoppage are estimates"
+ },
+ "test": {"where": "the three cosmetics customers", "length": "the first two weeks of February", "notice": "Send the written notice before December 18, because the contract requires 45 days' notice", "decided_by": "the General Manager"},
+ "conflicts": [
+  {"text": "Sales proposes an 18% increase because resin went up 18%. Resin is $600 of the $1,560 a pallet costs, so the cost rose $110, not 18%", "source": "costs.txt and resin_invoices.csv"},
+  {"text": "Sales says nobody left after the last increase, yet you lost 14% of your volume and Cloros del Norte buys less than half of what it used to", "source": "sales_by_customer.csv"}
+ ],
+ "missing": [
+  {"item": "Why Cloros del Norte buys less", "who_has_it": "its account manager", "why": "If it was quality and not price, fewer customers would leave than this note assumes"},
+  {"item": "What it costs Refrescos La Sierra to stop its line for a day", "who_has_it": "its plant manager", "why": "It tells you how far you can raise the price"}
+ ]
+}

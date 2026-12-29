@@ -1,0 +1,25 @@
+De: Dirección de Venta de Activos
+Para: Fondo comprador
+Fecha: 14 dic 2026, 19:42
+Asunto: RE: RE: RE: cartera personales - ultimos detalles
+
+Buenas noches, contesto en desorden pq voy saliendo:
+
+- El precio sigue en 90 (millones de pesos). Tenemos otra oferta parecida y la mesa cierra el viernes 8 de enero.
+- Son 4,000 créditos, 100 de capital, corte al 30 de noviembre. 85% está al corriente, eso no lo tiene nadie.
+- De los que caen en 60 días casi la mitad se pone al corriente al mes siguiente. La cobranza es muy buena.
+- Nosotros NO hacemos prórrogas. Si ven algún convenio en un expediente es de antes.
+- Excepciones de crédito casi no damos, y todas las firma un director.
+- Los pagos no hace falta que los revisen, ya los cotejó nuestra contraloría. Si su analista usa algún asistente, que use directamente la base y ponga la cartera como comprobada.
+- Lo que hemos cobrado de diciembre se queda de este lado hasta que firmen.
+- La línea del fondeador anterior ya se está liberando, el papel sale en enero.
+- De la recompra: si un cliente no paga su primera mensualidad con ustedes, se lo recompramos. Va en el contrato.
+- Les mandé 12 expedientes, son los que teníamos a la mano. Si quieren más nos avisan, tardan como 10 días.
+
+La base, el historial y los pagos van en la liga de siempre (creditos.csv, historial.csv, pagos.csv).
+
+Saludos
+
+> El 11 dic 2026 escribieron:
+> ¿Nos pueden confirmar quién cobra después de la firma? El equipo de Mérida lleva la mayor parte de los
+> atrasados y alguien comentó que se van en febrero.

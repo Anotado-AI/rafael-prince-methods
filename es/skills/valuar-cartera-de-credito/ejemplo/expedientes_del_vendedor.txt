@@ -1,0 +1,17 @@
+Los 12 que mandó el vendedor (los escogieron ellos)
+
+folio | contrato | pagaré | identificación | entrega del dinero | notas
+20002 | sí | sí | ok | transferencia ok |
+25003 | sí | sí | ok | transferencia ok | comprobante de domicilio vencido
+24042 | sí | sí | ok | ok |
+23514 | sí | sí | ok | ok |
+29010 | sí | "en trámite" | ok | ok | dicen que el pagaré lo tiene el fondeador
+22399 | sí | sí | ok | ok | le quedan 5 pagos
+23288 | sí | sí | ok | ok | no trae comprobante de ingresos. visto bueno del jefe de promotores
+23018 | sí | sí | ok | ok | trae CONVENIO de marzo 2026: "se recorren las mensualidades vencidas al final". en la base no dice nada
+27304 | sí | sí | ok | ok | otro convenio igual, marzo 2026
+26308 | sí | sí | firma no se parece | ok |
+25316 | sí | sí | ok | no hay transferencia. dice "aplicado a liquidación de 21049" | mismo cliente
+28155 | sí | sí | ok | a cuenta de un tercero (¿esposa?) |
+
+Los 200 que sorteamos nosotros están en expedientes.csv

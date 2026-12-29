@@ -1,0 +1,19 @@
+{
+ "empresa": "<nombre de la empresa>",
+ "junta": "<junta del 17 de diciembre de 2026>",
+ "moneda": "pesos",
+ "decision": "<qué se vota y por cuánto, hasta 14 palabras>",
+ "postura": "<aprobar, aprobar con cambios o no aprobar, con monto y condiciones, hasta 45 palabras>",
+ "por_que": "<la razón: qué pasó antes y qué pasaría ahora, hasta 65 palabras>",
+ "riesgo": "<el mayor riesgo con su cifra, contra qué se compara y qué queda si se repite lo peor, hasta 50 palabras>",
+ "casos": [
+  {"nombre": "Como viene", "archivo": "caso.json"},
+  {"nombre": "Con los cambios", "archivo": "caso_2.json"}
+ ],
+ "cuenta": "<null si usas casos; si no, quita casos y pon {\"titulo\": \"Caja en millones de pesos\", \"columnas\": [\"90 días\", \"60 días\"], \"renglones\": [[\"Caja hoy\", 30, 30], [\"Queda\", 9.2, 22.1]]}>",
+ "cambiaria": ["<de 1 a 3: el dato o papel que te haría cambiar de postura, y hacia dónde>"],
+ "falta": [{"dato": "<de 0 a 4: lo que no está en los papeles>", "quien": "<con quién verlo: Finanzas, el banco>", "peso": "<cuánto cambiaría la decisión>"}],
+ "no_cuadra": ["<de 0 a 3: las dos cifras, los dos papeles, cuál usaste y por qué>"],
+ "origen": [["<cifra>", "<papel y fecha>"]],
+ "supuestos": ["<solo los tuyos; los del motor se agregan solos>"]
+}

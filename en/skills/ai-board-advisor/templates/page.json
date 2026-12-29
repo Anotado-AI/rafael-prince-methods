@@ -1,0 +1,19 @@
+{
+ "company": "<company name>",
+ "meeting": "<board meeting, December 17, 2026>",
+ "currency": "<pesos, dollars or whichever the company reports in>",
+ "decision": "<what is being voted on and for how much, up to 14 words>",
+ "position": "<approve, approve with changes or do not approve, with amount and conditions, up to 45 words>",
+ "why": "<the reason: what happened before and what would happen now, up to 65 words>",
+ "risk": "<the biggest risk with its figure, what it is compared with and what is left if the worst repeats, up to 50 words>",
+ "cases": [
+  {"name": "As proposed", "file": "case.json"},
+  {"name": "With the changes", "file": "case_2.json"}
+ ],
+ "math": "<null if you use cases; otherwise remove cases and write {\"title\": \"Cash in millions of pesos\", \"columns\": [\"90 days\", \"60 days\"], \"rows\": [[\"Cash today\", 30, 30], [\"Cash left\", 9.2, 22.1]]}>",
+ "would_change": ["<1 to 3: the figure or paper that would change your position, and in which direction>"],
+ "missing": [{"item": "<0 to 4: what is not in the papers>", "who": "<who to ask: Finance, the bank>", "weight": "<how much it would change the decision>"}],
+ "conflicts": ["<0 to 3: both figures, both papers, which one you used and why>"],
+ "sources": [["<figure>", "<paper and date>"]],
+ "assumptions": ["<only yours; the program's are added automatically>"]
+}

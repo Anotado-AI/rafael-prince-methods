@@ -1,0 +1,46 @@
+{
+ "situacion": "rival",
+ "empresa": "Idiomas Jacaranda",
+ "producto": "clases de inglés",
+ "unidad": "alumno",
+ "lugar": "plantel",
+ "competidor": "Inglés Fácil",
+ "plan_nombre": "un plan básico",
+ "moneda": "MXN",
+ "fecha": "10 de diciembre de 2026",
+ "datos": {
+  "lista": {"valor": 1450, "de": "lista_de_precios.csv, renglón 2"},
+  "descuentos": [
+   {"nombre": "Por hermanos", "monto": 90, "de": "lista_de_precios.csv, renglón 3"},
+   {"nombre": "Por inscripción gratis", "monto": 60, "de": "lista_de_precios.csv, renglón 4"}
+  ],
+  "costo": {"valor": "95+35+50", "de": "costos.csv, renglones 2 a 4, sin maestros ni renta porque no bajan si se va un alumno"},
+  "lugares": {"valor": 12, "de": "correo_directora_centro.txt, primer párrafo"},
+  "enfrente": {"valor": "1+4", "de": "volante_competidor.txt: Centro y las cuatro próximas aperturas"},
+  "precio_rival": {"valor": "790+1200/12", "de": "volante_competidor.txt, con la inscripción de $1,200 repartida en 12 meses"},
+  "precio_rival_baja": {"valor": 740, "supuesto": "Quitaría la inscripción y bajaría otros $50"},
+  "plan": {"valor": 950, "de": "correo_directora_centro.txt, segundo párrafo"},
+  "fijo_rival": {"valor": "110000+8*15000", "supuesto": "Renta de un local de ese tamaño según anuncios de la zona, y un maestro por salón en los ocho que se ven desde la calle"},
+  "nuevos": {"valor": 330, "supuesto": "Ocho salones casi llenos dan unos 400 alumnos; cerca de 70 salieron de tus planteles"},
+  "nuevos_baja": {"valor": 380, "supuesto": "Solo le caben unos 50 más"},
+  "nuevos_igualas": {"valor": 120, "supuesto": "Al mismo precio nos escogería cerca de la tercera parte de los que atrajo"},
+  "tope_igualas": {"valor": 200, "supuesto": "Con $200 de diferencia ya nadie nuevo nos escoge por precio"},
+  "nuevos_plan": {"valor": 60, "supuesto": "La mitad que igualando, porque el plan trae menos"},
+  "tope_plan": {"valor": 150, "supuesto": "Con $150 de diferencia ya nadie nuevo toma el plan"},
+  "le_quitas": {"valor": 0.6, "supuesto": "Seis de cada diez de tus alumnos nuevos habrían entrado a Inglés Fácil"}
+ },
+ "grupos": [
+  {"nombre": "Certificación y adultos", "clientes": 260, "de": "alumnos_por_plantel.csv, promedio de los otros cuatro planteles en noviembre", "se_van": {"valor": 0.037, "de": "alumnos_por_plantel.csv, Centro contra los otros cuatro desde febrero de 2026"}, "toman_plan": {"valor": 0.40, "supuesto": "Lo que pasó en Universidad en 2024, según correo_directora_centro.txt"}},
+  {"nombre": "Niños", "clientes": 343, "de": "alumnos_por_plantel.csv, igual", "se_van": {"valor": 0.086, "de": "alumnos_por_plantel.csv, igual"}, "toman_plan": {"valor": 0.60, "supuesto": "Universidad en 2024, igual"}},
+  {"nombre": "Club de conversación", "clientes": 104, "de": "alumnos_por_plantel.csv, igual", "se_van": {"valor": 0.31, "de": "alumnos_por_plantel.csv, igual"}, "toman_plan": {"valor": 0.80, "supuesto": "Universidad en 2024, igual"}}
+ ],
+ "contradicciones": [
+  {"texto": "La directora dice que Centro perdió 200 alumnos y que todos los niños se van. Contra los otros planteles perdió cerca de 70, y de los niños se fue 8.6%", "fuente": "alumnos_por_plantel.csv"},
+  {"texto": "El volante dice $790. Con la inscripción anual de $1,200 el alumno paga $890 al mes", "fuente": "volante_competidor.txt, letra chica"},
+  {"texto": "La hoja de costos da $660 por alumno. Si se va uno, solo dejas de gastar $180: los maestros y la renta se siguen pagando", "fuente": "costos.csv"}
+ ],
+ "faltan": [
+  {"dato": "Cuántos alumnos del club de conversación se quedarían con un horario mejor o más corto", "a_quien": "la Dirección del plantel Centro", "decide_que": "Ahí se va 31%, y se puede cuidar sin tocar el precio"},
+  {"dato": "Contrato de renta del local de Inglés Fácil o anuncios de locales iguales", "a_quien": "un corredor de la zona", "decide_que": "Dice cuántos alumnos necesita para quedarse abierto"}
+ ]
+}

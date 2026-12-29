@@ -1,0 +1,46 @@
+ROUTING SOFTWARE -- notes, in the order they came. [Made-up company for trying out the AI guide]
+We are the buyer: Courier, 900 vans. Sellers: the founders and a fund. We're already a customer and tested the software in one city. No other buyer.
+
+>> why not do it ourselves
+IT says building it costs 125 million and takes 6 years; it would save 26 a year in year 10 and leave 12.6 a year. Cash by year: -17.5, -24.5, -24.5, -21, 1.4, 7, 10.5, 11.9, 12.6, 12.6.
+Renting it: 7 a year. The first year leaves us 3.5 after the rent, then 6.3, 6.3, 5.6, 4.2, 2.8, 1.4, 0.7, 0.7 and 0.7, because the competitor can rent it too.
+Buying it we save 34 a year in year 10. We'd close around month 28.
+
+>> how we got to this one
+We screened 70 vendors. 44 only track trucks. 15 don't own their code. 7 are already used by competitors. The 4 left ran a test with our data and 3 failed. That leaves the one in Monterrey.
+
+>> their numbers (thousands of pesos, 2025)
+EBITDA ............. 20,000   checked against invoices and the bank, it ties
+Equipment and servers: 2021 3,700 / 2022 3,100 / 2023 3,600 / 2024 3,400 / 2025 3,800. None of it was for growth.
+Their business grows about 4% a year by itself.
+Debt at closing 18 million, already including what they collected up front from three customers. Cash 6 million. Working capital is 3 million short of its 24-month normal.
+
+>> the team
+Four people wrote the software. We talked to each one alone, without their boss (notes in folder 5). Two aren't sure they want to stay in a big company.
+Memo's proposal: instead of 10%, make 25% of the price payable only if the software delivers the savings. Same month 24. The head of delivery keeps watch.
+
+>> the code
+Two of the developers started the code before they joined the company and never assigned it. If the code doesn't belong to the company we're buying nothing. The lawyers have the document ready, it still has to be signed.
+
+>> other
+There's 2 million of VAT in dispute. The tax advisor says that if it is lost the seller has to pay it.
+Two customers have a clause saying they must accept the new owner. No answer yet.
+The lawyer already confirmed we don't need merger clearance. The loan is approved.
+
+>> what we save
+Fuel: we spend 12 thousand pesos a month per van. In the test it dropped 12%. The fleet manager signs for it.
+Delivery hours: driver and helper cost 28 thousand a month per van. In the test the same deliveries took 6% fewer hours. The head of delivery signs for it.
+Half the first year, 90% the second, all of it the third.
+It was a flat city with no rain.
+Bonuses to keep the team plus installing it in the vans: 35.
+
+>> where the negotiation stands
+Letter of intent at 180, 60 days of exclusivity. Then we offered 205, 220 and 230. They asked 315, then 280, 250, and have now accepted 230.
+How it's paid: before due diligence it was 80% at closing, 10% in escrow for 18 months and 10% in month 24. Now 65, 10 and 25.
+The fund wants to get paid and owe nothing afterwards. Cap: them 5%, us 20%, settled at 10%. Time 12 / 24 / 18 months. Deductible 1% / 0.25% / 0.5%. Non-compete: none / 3 / 2 years.
+From the fund: "there are no hidden liabilities, please do not bring up the VAT matter with the board"
+
+>> finance
+return we ask for 12%, growth 2%, tax 30%
+our EBITDA is 140, we owe 248, the bank lends up to 2.5 times both EBITDAs
+The board wants the deal to leave at least 40 million.

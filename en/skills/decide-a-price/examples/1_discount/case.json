@@ -1,0 +1,41 @@
+{
+ "situation": "discount",
+ "company": "Espuma Clara",
+ "product": "liquid laundry soap, 3 liters",
+ "unit": "bottle",
+ "customer": "Super Nogal",
+ "competitor": "the other brand",
+ "period": "quarter",
+ "currency": "MXN",
+ "date": "December 10, 2026",
+ "how_they_want_it": "invoice",
+ "data": {
+  "list_price": {"value": 82, "from": "list_and_discounts.csv, row 3"},
+  "discounts": [
+   {"name": "Volume discount", "amount": 4.10, "from": "list_and_discounts.csv, row 4"},
+   {"name": "Early payment", "amount": 1.64, "from": "list_and_discounts.csv, row 5"},
+   {"name": "Delivery to its warehouse", "amount": 2.26, "from": "list_and_discounts.csv, row 6"}
+  ],
+  "shelf_price": {"value": 116, "from": "buyer_email.txt, first paragraph; sales_by_store.csv says the same"},
+  "vat": {"value": 0.16, "assumed": "The shelf price includes VAT and the price list says “Before VAT”"},
+  "unit_cost": {"value": 40, "from": "finance_email.txt, first paragraph, without rent, salaries, or depreciation"},
+  "volume": {"value": 1420000, "assumed": "Normal sales at the 12 sample stores, times 180 stores and 13 weeks"},
+  "asked": {"value": 12, "from": "buyer_email.txt, first paragraph"},
+  "promised_price": {"value": 99, "from": "buyer_email.txt, first paragraph"},
+  "offer": {"value": null},
+  "sales_lift": {"value": 0.57, "assumed": "The September promotion in sales_by_store.csv, stripping out endcap lift and early buying (only 8 stores)"},
+  "lift_price": {"value": 99, "from": "sales_by_store.csv, week of August 31"},
+  "pass_through": {"value": "(116-109.90)/1.16/8", "assumed": "In June you paid $8 off invoice (agreement_2026.txt, Schedule B) and the shelf price dropped from $116 to $109.90 (a single promotion)"},
+  "from_competitor": {"value": 0.30, "assumed": "Cautious judgment: there are no sales figures for the other brand"}
+ },
+ "test": {"where": "40 stores in the central region", "length": "four weeks", "decided_by": "the Head of Sales"},
+ "conflicts": [
+  {"text": "The buyer says September rose 80% on price alone. Across the eight stores it averaged 71%: 84% with an endcap and 63% without one; stripping out about 7% in early buying from the non-endcap stores leaves 57% from price alone", "source": "sales_by_store.csv"},
+  {"text": "The buyer says it is the same promotion. In September you paid per bottle sold at $99, not off invoice", "source": "agreement_2026.txt, Schedule B"},
+  {"text": "The buyer says a normal quarter is 1.6 million bottles. The sample points to 1.42", "source": "sales_by_store.csv"}
+ ],
+ "missing": [
+  {"item": "The other brand's sales in the stores that ran the promotion", "who_has_it": "Super Nogal", "why": "It shows how much of the extra volume comes from that brand and whether it will respond"},
+  {"item": "Invoices for the June and September endcaps", "who_has_it": "Marketing", "why": "They confirm whether the chain really pays for them"}
+ ]
+}

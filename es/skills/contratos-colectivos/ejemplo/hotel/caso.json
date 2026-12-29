@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "fecha": "2027-01-01",
+  "base_antiguedad": "reconocida",
+  "autorizado": 14000000.0,
+  "huelga": {
+    "margen_dia": 900000.0,
+    "caidos": 0.5
+  },
+  "supuestos": {
+    "tasa": 0.1,
+    "aumento": 0.05,
+    "merito": 0.012,
+    "inflacion": 0.04,
+    "carga": 0.35,
+    "neto_sueldo": 0.85,
+    "en_el_recibo": 0.95,
+    "al_ahorro": 0.17,
+    "isr": 0.3,
+    "deducible": 0.53,
+    "tope_fondo": 55600,
+    "tope_vales": 1426,
+    "tasa_persona": 0.12,
+    "salario_minimo": 348.12,
+    "sueldo_entrada": 420.0,
+    "renuncia": [
+      [
+        0,
+        0.3
+      ],
+      [
+        1,
+        0.18
+      ],
+      [
+        2,
+        0.13
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        5,
+        0.065
+      ],
+      [
+        10,
+        0.035
+      ],
+      [
+        15,
+        0.018
+      ]
+    ],
+    "despido": [
+      [
+        0,
+        0.015
+      ],
+      [
+        15,
+        0.008
+      ]
+    ],
+    "mujeres": 0.35,
+    "año": 2027,
+    "factor_rotacion": 1.0,
+    "factor_mortalidad": 1.0,
+    "factor_invalidez": 1.0,
+    "edad_retiro": 60,
+    "servicio_retiro": 15,
+    "se_jubila": 0.6,
+    "edad_obligada": 65,
+    "altas": 0,
+    "entrada": [
+      [
+        18,
+        0.08
+      ],
+      [
+        20,
+        0.14
+      ],
+      [
+        22,
+        0.18
+      ],
+      [
+        24,
+        0.16
+      ],
+      [
+        26,
+        0.13
+      ],
+      [
+        28,
+        0.1
+      ],
+      [
+        30,
+        0.08
+      ],
+      [
+        33,
+        0.06
+      ],
+      [
+        36,
+        0.04
+      ],
+      [
+        40,
+        0.03
+      ]
+    ]
+  },
+  "propuestas": [
+    {
+      "nombre": "Petición",
+      "clausulas": [
+        {
+          "tipo": "sueldo",
+          "puntos": 0.07
+        },
+        {
+          "tipo": "jornada",
+          "horas": 40
+        }
+      ]
+    },
+    {
+      "nombre": "Oferta",
+      "clausulas": [
+        {
+          "tipo": "sueldo",
+          "puntos": 0.065
+        },
+        {
+          "tipo": "jornada",
+          "horas": {
+            "2027": 44,
+            "2028": 42,
+            "2029": 40
+          }
+        }
+      ]
+    }
+  ],
+  "empresa": "hotel",
+  "padron": "nomina.csv"
+}

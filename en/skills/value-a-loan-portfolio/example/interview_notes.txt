@@ -1,0 +1,28 @@
+ROUGH NOTES, HALF CLEANED UP. Dec 16 2026
+
+COLLECTIONS (manager, 11:10)
+- month-end: “the ones about to hit three missed payments, we push their dates back, otherwise the delinquency metric shoots up”
+- how many? “around fifty a month, sometimes fewer”
+- she approves them herself by email to IT. no form
+- bonus: % of portfolio current on the last day of the month
+- mentioned loan 23018 in March. also 28155. couldn’t say whether money came in
+- defaulted loans: “we call every one of them daily”. asked for the call log and twenty recordings (pending)
+- Merida team: 9 people, 2 have already given notice
+
+RISK (deputy director, 12:30)
+- “there are no extensions here, the manual forbids them”
+- exceptions: “just a handful”. doesn’t have the list handy, will send it (pending)
+- 1 in 4 loans goes to borrowers with no employer. claims they pay the same as everyone else (??)
+
+ORIGINATION (head of sales agents, 13:15)
+- agents get paid the day the loan funds. if the borrower stops paying, “that’s Collections’ problem”
+- if the applicant has no proof of income, “it goes in as an exception and funds the same day”
+- he approves the exceptions himself, by text. his bonus is also per loan funded
+
+IT (didn’t want to be recorded)
+- date changes happen “by ticket”. asked for the log: didn’t have it handy
+- backup from Nov 2025: “I’ll generate it for you” -> red flag
+
+TREASURY
+- collections go into 1 account. then corrected: 2, the second belongs to a retail payment network
+- unidentified deposits: applied “when the customer calls to complain”
